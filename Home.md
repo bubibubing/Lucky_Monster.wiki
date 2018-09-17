@@ -5,6 +5,10 @@
   * [[Data Flow Diagram|Analysis Model#data-flow-diagram]]
   * [[ER Diagram|Analysis Model#er-diagram]]
   * [[Decision Table|Analysis Model#decision-rable]]
+  * [[Class Diagram|Analysis Model#class-diagram]]
+  * [[Dialog Map|Analysis Model#dialog-map]]
+  * [[Sequence Diagram|Analysis Model#sequence-diagram]]
+  * [[State Transition Diagram|Analysis Model#state-transition-diagram]]
 * [[Functional Requirement|Functional Requirements]]
 * [[Use Case Description|Use Case Description]]
 
