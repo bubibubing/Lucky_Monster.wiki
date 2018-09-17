@@ -1,7 +1,7 @@
 # Analysis Model
 
 
-# Use Case Diagram
+## Use Case Diagram
 
 ![](https://www.lucidchart.com/publicSegments/view/d9b7c971-3a4a-4e54-98c7-9badf1f3c49f/image.png)
 ***
