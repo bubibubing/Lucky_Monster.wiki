@@ -1,5 +1,112 @@
 # Use Case Description
 
+## Map Status Update
+
+### UC-1.1
+-|-
+----|----
+Use Case ID: | UC-1.1
+Use Case Name: | View Event Summary
+Created By: | 
+Last Updated By: | 
+Date Created: | 14/09/2018
+Date Last Updated: | 14/09/2018
+
+-|-
+----|----
+Actors: | Website visitor
+Description: | View event summary from a device
+Preconditions: | The visitor has network access
+Postconditions: | The visitor sees the emergency events
+Priority: | High
+Frequency of Use: | High
+Normal Flow: | <br>1. The visitor enters the website<br>2. The web application displays the visitor’s location (if available), reported events <br>3. together with relevant information (e.g. weather, road information)<br>4. The visitor moves the mouse onto the icon representing an event<br>5. The application gives the type of event, a brief summary of it and the agency responsible for it
+Alternative Flows: | -
+Exceptions: | -
+Includes: | -
+Special Requirements: | -
+Assumptions: | -
+Notes and Issues: | -
+
+### UC-1.2
+-|-
+----|----
+Use Case ID: | UC-1.2
+Use Case Name: | Filter Element on the map
+Created By: | 
+Last Updated By: | 
+Date Created: | 14/09/2018
+Date Last Updated: | 14/09/2018
+
+-|-
+----|----
+Actors: | Website visitor
+Description: | Filter out the elements displayed on the map
+Preconditions: | The visitor enters the website
+Postconditions: | The visitor filters out the information he is interested in on the map
+Priority: | High
+Frequency of Use: | Medium
+Normal Flow: | <br>1. The visitor moves the mouse over the dropdown button on top of map<br>2. The application displays a list of types of information<br>3. The visitor ticks the types of information he is interested in<br>4. The application only displays the information the visitor selects
+Alternative Flows: | 
+Exceptions: | -
+Includes: | -
+Special Requirements: | -
+Assumptions: | -
+Notes and Issues: | -
+
+### UC-1.3
+-|-
+----|----
+Use Case ID: | UC-1.3
+Use Case Name: | View Event Details
+Created By: | 
+Last Updated By: | 
+Date Created: | 14/09/2018
+Date Last Updated: | 14/09/2018
+
+-|-
+----|----
+Actors: | Website visitor
+Description: | View the details of an event
+Preconditions: | The visitor enters the website
+Postconditions: | The visitor sees the details of an event
+Priority: High
+Frequency of Use: | Medium
+Normal Flow: | 1. The visitor moves the mouse over an event to see the summary<br>2. The visitor clicks on the event on the map<br>3. The application opens a new window and displays the details of the event and the map which shows the visitor’s location, location of the event and related facilities
+Alternative Flows: | 
+Exceptions: | -
+Includes: | -
+Special Requirements: | -
+Assumptions: | -
+Notes and Issues: | -
+
+### UC-1.4
+-|-
+----|----
+Use Case ID: | UC-1.4
+Use Case Name: | Get Direction 
+Created By: | 
+Last Updated By: | 
+Date Created: | 14/09/2018
+Date Last Updated: | 14/09/2018
+
+-|-
+----|----
+Actors: | Website visitor
+Description: | Get direction to a location
+Preconditions: | The visitor enters the detail page of an event
+Postconditions: | The visitor gets direction to a location (e.g. an emergency shelter, hospital)
+Priority: Medium
+Frequency of Use: | Low
+Normal Flow: | <br>1. On the detail page, the map displays related facility locations<br>2. The visitor moves the mouse over these locations<br>3. The map displays the location, contact, availability of the facility together with a “Get Direction” button<br>4. The visitor clicks on the button<br>5. The application opens a new window and redirects to Google Maps and gives the direction
+Alternative Flows: | 
+Exceptions: | -
+Includes: | -
+Special Requirements: | -
+Assumptions: | -
+Notes and Issues: | -
+
+
 ## Call Center
 
 ### UC-2.1
