@@ -50,3 +50,29 @@ Includes: | -
 Special Requirements: | The system must display all the records within 0.3 second
 Assumptions: | The system displays only three months data with less than 1000 crisis records
 Notes and Issues: | -
+
+## 3
+-|-
+----|----
+Use Case ID: | 
+Use Case Name: | Edit the crisis records
+Created By: | CAO LIU
+Last Updated By: | 
+Date Created: | 
+Date Last Updated: | 
+
+-|-
+----|----
+Actors: | Call center operator
+Description: | Call center operator shall edit the crisis records
+Preconditions: | 1. The call center operator has logged into the system and go to view record page<br>2. The record has been created and stored in the system
+Postconditions: | The system save the new edited records and update database
+Priority: | Medium
+Frequency of Use: | High
+Normal Flow: | 1. The call center click on ‘edit’ button of on the view record page<br>2. The system prompt a page for editing the records<br>3. The call center operator edits the records<br>4. The call center operator clicks the save button<br>5. The system saves the changes, closes the prompt window and displays the records
+Alternative Flows: | AF-S4<br>1. The call center operator clicks the bottom “Discard”<br>2. The call center operator closes the prompt window without saving the changes<br>3. Exit
+Exceptions: | -
+Includes: | -
+Special Requirements: | -
+Assumptions: | -
+Notes and Issues: | -
