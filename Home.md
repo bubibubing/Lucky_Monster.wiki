@@ -13,7 +13,7 @@
   * [[Map Status Update|Functional Requirements#map-status-updates]]
   * [[Call center operation|Functional Requirements#call-center]]
 * [[Use Case Description|Use Case Description]]
-  *[[Map|]]
+  * [[Map|]]
 * [[Non-Functional Requirements|Non-Functional Requirements]]
-  *[[Reliability|Non-Functional Requirements#Reliability]]
+  * [[Reliability|Non-Functional Requirements#Reliability]]
 
