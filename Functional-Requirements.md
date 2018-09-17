@@ -1,10 +1,6 @@
 ## Functional Requirements
 
-# MAP STATUS UPDATES
-
-System Requirements Specifications
-
-# Functional Requirements
+### MAP STATUS UPDATES
 
 * 1\. Call centre must be able to provide data to the map system.
   * 1.1. When a report on an incident is in, call centre must be able to enter caller's name, mobile number, incident's location (in full address with postal code and building unit number when the caller has knowledge of such information) and type of assistance requested (Emergency Ambulance, Rescue and Evacuation, Fire-FIghting, of Gas Leak Control) into the form provided by system.
@@ -46,3 +42,10 @@ System Requirements Specifications
   * 7.1. Locations of government and non-government agencies that handle a crisis should be displayed in the system
     * 7.1.1. Government agencies are Ministry of Defence, Ministry of Finance, Ministry of Health, Ministry of Manpower, Ministry of the Environment and Water Resources, and Ministry of Transport
     * 7.1.2. Non-government agencies are Crisis Relief Society, Mercy Relief, and Red Cross
+
+### Call Center
+
+
+
+
+
