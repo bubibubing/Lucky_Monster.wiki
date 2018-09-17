@@ -20,19 +20,19 @@
 
 ***
 
+## Dialog Map
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Dialog%20Map%20Draft%20%231.png)
+
+***
+## State Transition Diagram
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/State%20Transitition%20Diagram.png)
+
+***
+
 ## Class Diagram
 ![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Class%20diagram.PNG)
 
 ***
 
-## Dialog Map
-![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Dialog%20Map%20Draft%20%231.png)
-
-***
-
 ## Sequence Diagram
 ![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/New%20crisis%20sequence%20diagram.PNG)
-
-***
-## State Transition Diagram
-![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/State%20Transitition%20Diagram.png)
