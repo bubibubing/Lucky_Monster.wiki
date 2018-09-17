@@ -10,8 +10,8 @@
   * [[Sequence Diagram|Analysis Model#sequence-diagram]]
   * [[State Transition Diagram|Analysis Model#state-transition-diagram]]
 * [[Functional Requirement|Functional Requirements]]
-  * [[Map Status Update|Functional Requirement#map-status-update]]
-  * [[Call center operation|Fucntional Requirement#call-center]]
+  * [[Map Status Update|Functional Requirements#map-status-updates]]
+  * [[Call center operation|Fucntional Requirements#call-center]]
 * [[Use Case Description|Use Case Description]]
 * [[Non-Functional Requirements|Non-Functional Requirements]]
 
