@@ -11,7 +11,7 @@
   * [[State Transition Diagram|Analysis Model#state-transition-diagram]]
 * [[Functional Requirement|Functional Requirements]]
   * [[Map Status Update|Functional Requirements#map-status-updates]]
-  * [[Call center operation|Fucntional Requirements#call-center]]
+  * [[Call center operation|Functional Requirements#call-center]]
 * [[Use Case Description|Use Case Description]]
 * [[Non-Functional Requirements|Non-Functional Requirements]]
 
