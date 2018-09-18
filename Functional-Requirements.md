@@ -1,6 +1,6 @@
 ## Functional Requirements
 
-### MAP STATUS UPDATES
+### Map Status Updates
 
 * 1\. Call centre must be able to provide data to the map system.
   * 1.1. When a report on an incident is in, call centre must be able to enter caller's name, mobile number, incident's location (in full address with postal code and building unit number when the caller has knowledge of such information) and type of assistance requested (Emergency Ambulance, Rescue and Evacuation, Fire-FIghting, of Gas Leak Control) into the form provided by system.
@@ -87,7 +87,8 @@
   * 14.2. The admin users must be able to add a new user account
   * 14.3. The admin users must be able to delete a user account
   * 14.4. The admin users must be able to change the password of the user account
-###Information Dispatching System
+
+### Information Dispatching System
 * 15\. Information dispatching system shall generate crisis status summary report and send it to Prime Minister’s office every 30 minutes through email.
   * 15.1. Information dispatching system shall be able to generate the status summary report according to the crisis records in the database automatically.
   * 15.2. The status summary report shall include all crisis records whose submission time or last-edited time is within 30 minutes.
@@ -96,5 +97,3 @@
   * 15.5. Trends of crisis must include the area which are experiencing more numbers of crisis than usual and which types of crisis are more prevalent 
 * 16\. Information dispatching system shall publish crisis information on Facebook and Twitter with a frequency of 24 hours.
   * 16.1. The published information shall include latest locations of civil defense shelters and contact information of civil departments.
-  * 16.2. Information dispatching system shall send SMS to relevant agencies whenever there is a crisis.
-  * 16.3. The SMS message shall include the type, exact location, status of the crisis and type of assistance requested.
