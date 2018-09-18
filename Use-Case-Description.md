@@ -265,3 +265,81 @@ Special Requirements: | -
 Assumptions: | -
 Notes and Issues: | -
 
+## Information Dispatch System
+
+### UC-3.1
+
+-|-
+----|----
+Use Case ID: | UC-3.1 
+Use Case Name: | Receive Status Report
+Created By: | 
+Last Updated By: | 
+Date Created: | 13/09/2018
+Date Last Updated: | 13/09/2018
+
+-|-
+----|----
+Actors: | Prime Minister Office
+Description: | Prime Minister’s Office will receive crisis status summary report every 30 minutes
+Preconditions: | 
+Postconditions: | PM office receives a status summary report
+Priority: | High
+Frequency of Use: | High
+Normal Flow: | 1. CMS generate crisis status report based on last 30 minutes’ crisis report which summarizing key indicators such as the number of crisis happened in last 30 minutes, types of the crisis, the current situation of the crisis, the location of the crisis.<br>2. Prime Minister Office will get the status report every 30 minutes through email.
+Exceptions: | -
+Includes: | -
+Special Requirements: | -
+Assumptions: | -
+Notes and Issues: | -
+
+### UC-3.2
+-|-
+----|----
+Use Case ID: | UC-3.2
+Use Case Name: | Receive Information
+Created By: | 
+Last Updated By: | 
+Date Created: | 13/09/2018
+Date Last Updated: | 13/09/2018
+
+-|-
+----|----
+Actors: | Facebook User, Twitter User
+Description: | Allow Facebook and Twitter Users to view useful information posted by Crisis Management System(CMS)
+Preconditions: | Information are posted on Social Medial
+Postconditions: | -
+Priority: | High
+Frequency of Use: | Medium
+Normal Flow: | 1. Facebook and Twitter users will able to view useful information on Facebook and Twitter once per day, involves Civil Defence shelters, neighbourhood police station, dengue outbreak areas and location of clinics and hospitals. 
+Exceptions: | -
+Includes: | -
+Special Requirements: | -
+Assumptions: | -
+Notes and Issues: | -
+
+### UC-3.3
+
+-|-
+----|----
+Use Case ID: | UC-3.3
+Use Case Name: | Receive Information
+Created By: | 
+Last Updated By: | 
+Date Created: | 13/09/2018
+Date Last Updated: | 13/09/2018
+
+-|-
+----|----
+Actors: | Emergency Agencies
+Description: | Sends SMS to Relevant Agencies
+Preconditions: | Call Centre operator has submitted the crisis report
+Postconditions: | -
+Priority: | High
+Frequency of Use: | Medium
+Normal Flow: | 1. CMS retrieve the type of the crisis, which includes Emergency Ambulance, Rescue and Evacuation, Fire-Fighting and Gas Leak Control.<br>2. CMS sends SMS to relevant agencies based on the type of the crisis which includes name and mobile number of the crisis reporter and the location as well as the type of the crisis. For example, Singapore Civil Defence Force (SCDF) responses to Emergency Ambulance, Rescue and Evacuation and Fire-Fighting; Singapore Power responses to Gas Leak Control.
+Exceptions: | -
+Includes: | -
+Special Requirements: | -
+Assumptions: | -
+Notes and Issues: | -
