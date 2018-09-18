@@ -13,7 +13,7 @@
   * [[Map Status Update|Functional Requirements#map-status-updates]]
   * [[Call center operation|Functional Requirements#call-center]]
 * [[Use Case Description|Use Case Description]]
-  * [[Map Status Update|Use Case Description#map-status-update]]
+  * [[Crisis Display System|Use Case Description#crisis-display-system]]
   * [[Call Center Operation|Use Case Description#call-center]]
   * [[Infomation Dispatch System|Use Case Description#information-dispatch-system]]
 * [[Non-Functional Requirements|Non-Functional Requirements]]
