@@ -297,7 +297,7 @@ Notes and Issues: | -
 -|-
 ----|----
 Use Case ID: | UC-3.2
-Use Case Name: | Receive Information
+Use Case Name: | Information post on 
 Created By: | 
 Last Updated By: | 
 Date Created: | 13/09/2018
@@ -307,11 +307,11 @@ Date Last Updated: | 13/09/2018
 ----|----
 Actors: | Facebook User, Twitter User
 Description: | Allow Facebook and Twitter Users to view useful information posted by Crisis Management System(CMS)
-Preconditions: | Information are posted on Social Medial
+Preconditions: | Facebook User and Twitter User subscribed to the public account of CMS
 Postconditions: | -
 Priority: | High
 Frequency of Use: | Medium
-Normal Flow: | 1. Facebook and Twitter users will able to view useful information on Facebook and Twitter once per day, involves Civil Defence shelters, neighbourhood police station, dengue outbreak areas and location of clinics and hospitals. 
+Normal Flow: | 1. The system post useful information on Facebook and Twitter once per day, involves Civil Defence shelters, neighborhood police station, dengue outbreak areas and location of clinics and hospitals.<br> 2. Facebook and Twitter users open the app and view CMS posts.
 Exceptions: | -
 Includes: | -
 Special Requirements: | -
@@ -323,7 +323,7 @@ Notes and Issues: | -
 -|-
 ----|----
 Use Case ID: | UC-3.3
-Use Case Name: | Receive Information
+Use Case Name: |Emergency Agencies shall receive CMS information
 Created By: | 
 Last Updated By: | 
 Date Created: | 13/09/2018
@@ -333,11 +333,11 @@ Date Last Updated: | 13/09/2018
 ----|----
 Actors: | Emergency Agencies
 Description: | Sends SMS to Relevant Agencies
-Preconditions: | Call Centre operator has submitted the crisis report
-Postconditions: | -
+Preconditions: | 1. Call Centre operator has submitted the crisis report.<br>2. The mobile numbers of agencies have been stored in the system
+Postconditions: | 1. The responsible agencies receive the information and send staff to handle the crisis.
 Priority: | High
 Frequency of Use: | Medium
-Normal Flow: | 1. CMS retrieve the type of the crisis, which includes Emergency Ambulance, Rescue and Evacuation, Fire-Fighting and Gas Leak Control.<br>2. CMS sends SMS to relevant agencies based on the type of the crisis which includes name and mobile number of the crisis reporter and the location as well as the type of the crisis. For example, Singapore Civil Defence Force (SCDF) responses to Emergency Ambulance, Rescue and Evacuation and Fire-Fighting; Singapore Power responses to Gas Leak Control.
+Normal Flow: | 1. CMS retrieve the type of the crisis, which includes Emergency Ambulance, Rescue and Evacuation, Fire-Fighting and Gas Leak Control.<br>2. CMS matches the type of crisis to responsible agencies<br>3. CMS sends SMS to relevant agencies, which includes the name and mobile number of the crisis witness, the street name and postal code of location as well as the type of the crisis. 
 Exceptions: | -
 Includes: | -
 Special Requirements: | -
