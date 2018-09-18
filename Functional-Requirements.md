@@ -43,9 +43,9 @@
     * 7.1.1. Government agencies are Ministry of Defence, Ministry of Finance, Ministry of Health, Ministry of Manpower, Ministry of the Environment and Water Resources, and Ministry of Transport
     * 7.1.2. Non-government agencies are Crisis Relief Society, Mercy Relief, and Red Cross
 ### Call Center
-* 8\. Call center operators must login to the system
+* 8\. Call center operators must log in to the system
   * 8.1. Call center operators must use their real names as their usernames
-  * 8.2. Call center operators must login to the system using their user ID and password
+  * 8.2. Call center operators must log in to the system using their user ID and password
   * 8.3. The length of password must be at least 8
   *8.4. The password can only consist of numbers and alphabets.
 * 9\. Call center operators must enter the crisis information using the call center interface
@@ -87,18 +87,14 @@
   * 14.2. The admin users must be able to add a new user account
   * 14.3. The admin users must be able to delete a user account
   * 14.4. The admin users must be able to change the password of the user account
+###Information Dispatching System
 * 15\. Information dispatching system shall generate crisis status summary report and send it to Prime Minister’s office every 30 minutes through email.
   * 15.1. Information dispatching system shall be able to generate the status summary report according to the crisis records in the database automatically.
   * 15.2. The status summary report shall include all crisis records whose submission time or last-edited time is within 30 minutes.
   * 15.3. The status summary report shall include the type, exact location, number of injured people and status of each crisis.
   * 15.4. The status summary report shall also include the trend of a crisis if its record is updated more than once within 30 minutes.
   * 15.5. Trends of crisis must include the area which are experiencing more numbers of crisis than usual and which types of crisis are more prevalent 
-Information dispatching system shall publish crisis information on Facebook and Twitter with a frequency of 24 hours.
-The published information shall include latest locations of civil defence shelters and contact information of civil departments.
-Information dispatching system shall send SMS to relevant agencies whenever there is a crisis.
-The SMS message shall include the type, exact location, status of the crisis and type of assistance requested.
-
-
-
-
-
+* 16\. Information dispatching system shall publish crisis information on Facebook and Twitter with a frequency of 24 hours.
+  * 16.1. The published information shall include latest locations of civil defense shelters and contact information of civil departments.
+  * 16.2. Information dispatching system shall send SMS to relevant agencies whenever there is a crisis.
+  * 16.3. The SMS message shall include the type, exact location, status of the crisis and type of assistance requested.
