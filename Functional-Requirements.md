@@ -88,7 +88,7 @@
   * 14.3. The admin users must be able to delete a user account
   * 14.4. The admin users must be able to change the password of the user account
 
-### Information Dispatching System
+### Information Dispatch System
 * 15\. Information dispatching system shall generate crisis status summary report and send it to Prime Minister’s office every 30 minutes through email.
   * 15.1. Information dispatching system shall be able to generate the status summary report according to the crisis records in the database automatically.
   * 15.2. The status summary report shall include all crisis records whose submission time or last-edited time is within 30 minutes.
