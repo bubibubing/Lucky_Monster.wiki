@@ -1,7 +1,11 @@
 # Welcome to the Lucky_Monster wiki!
 ## CZ3003 Crisis Management System
+* [[Use Case Diagram|Analysis Model#use-case-diagram]]
+* [[Use Case Description|Use Case Description]]
+  * [[Crisis Display System|Use Case Description#crisis-display-system]]
+  * [[Call Center Operation|Use Case Description#call-center]]
+  * [[Infomation Dispatch System|Use Case Description#information-dispatch-system]]
 * [[Analysis Model|Analysis Model]]
-  * [[Use Case Diagram|Analysis Model#use-case-diagram]]
   * [[Data Flow Diagram|Analysis Model#data-flow-diagram]]
   * [[ER Diagram|Analysis Model#er-diagram]]
   * [[Decision Table|Analysis Model#decision-rable]]
@@ -13,10 +17,7 @@
   * [[Map Status Update|Functional Requirements#map-status-updates]]
   * [[Call center operation|Functional Requirements#call-center]]
   * [[Information Dispatch System|Functional Requirements#information-dispatch-system]]
-* [[Use Case Description|Use Case Description]]
-  * [[Crisis Display System|Use Case Description#crisis-display-system]]
-  * [[Call Center Operation|Use Case Description#call-center]]
-  * [[Infomation Dispatch System|Use Case Description#information-dispatch-system]]
 * [[Non-Functional Requirements|Non-Functional Requirements]]
   * [[Reliability|Non-Functional Requirements#Reliability]]
+
 
