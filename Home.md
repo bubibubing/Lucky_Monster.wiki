@@ -19,5 +19,5 @@
   * [[Information Dispatch System|Functional Requirements#information-dispatch-system]]
 * [[Non-Functional Requirements|Non-Functional Requirements]]
   * [[Reliability|Non-Functional Requirements#Reliability]]
-
+* [[Evaluate architecture alternatives and select candidate architecture|Evaluate architecture alternatives and select candidate architecture]]
 
