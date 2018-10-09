@@ -2,15 +2,26 @@
 Client & Server Architecture
 Connectors: Communicate through messages
 ## Architecture evaluation
-In client server architeture, many clients request and receives services from a centralized server. Client computers provide an interface which allows a computer user to request services of the server and to display the results that the server returns. Servers wait for requests from clients and then respond to them. 
+In client&server architecture, many clients request and receives services from a centralized server. Client computers provide an interface which allows a computer user to request services of the server and to display the results that the server returns. Servers wait for requests from clients and then respond to them. 
 ### Advantages
 1. Centralization of control
-The dedicated server control access, resources and integrity of the data. Hence a program or unauthorized client cannot damage the system.This centralization also facilitates task of updating data or other resources
+The dedicated server control access, resources and integrity of the data. Hence a program or unauthorized client cannot damage the system. This centralization also facilitates task of updating data or other resources
 
 1. Scalability
 You can increase the capacity of clients and servers separately. Any element can be increased (or enhanced) at any time, or you can add new nodes to the network (clients or servers).
 
 1. Maintainability
-distribute the roles and responsibilities to several standalone computers, you can replace, repair, upgrade, or even move a server, while  customers will not be affected by that change (or minimally affect). This independence of the changes is also known as encapsulation.
+Client and server act as different roles and have their own responsibility. Because of the independency between client and server, when the server is replaced, repaired upgraded or even moved, the customer(client) will be minimally affected by that change.
 
 ## Reasons
+1. As the number of clients is not large, we implement decoupling and place most of the computation at the server side to achieve well modifiability. In this case, improving detailed functions can be done simply on the specified client or server side without modifying the other parts. 
+
+1. In the CMS system, clients and server are always running concurrently and independently. Therefore, we choose client&server architecture as the candidate which allows the components to be executed in parallel. 
+
+1. This architecture allows easy maintainance of each subsystem.
+   Map
+   Call center: Other staff are allowed to access this system, it is easy to add a group of client with minimal modification on the server side.
+   Info dispatch: It is likely that some other social media will become popular in the future, so a subsystem where adding a new client component is easy to achieve is needed. 
+
+
+1. 
