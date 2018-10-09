@@ -1,6 +1,6 @@
 # Welcome to the Lucky_Monster wiki!
 ## CZ3003 Crisis Management System
-* [[Use Case Diagram|Analysis Model#use-case-diagram]]
+##Lab1
 * [[Use Case Description|Use Case Description]]
   * [[Crisis Display System|Use Case Description#crisis-display-system]]
   * [[Call Center Operation|Use Case Description#call-center]]
@@ -19,5 +19,6 @@
   * [[Information Dispatch System|Functional Requirements#information-dispatch-system]]
 * [[Non-Functional Requirements|Non-Functional Requirements]]
   * [[Reliability|Non-Functional Requirements#Reliability]]
+#Lab2
 * [[Evaluate architecture alternatives and select candidate architecture|Evaluate architecture alternatives and select candidate architecture]]
 
