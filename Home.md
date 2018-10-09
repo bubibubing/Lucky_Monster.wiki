@@ -19,6 +19,10 @@
   * [[Information Dispatch System|Functional Requirements#information-dispatch-system]]
 * [[Non-Functional Requirements|Non-Functional Requirements]]
   * [[Reliability|Non-Functional Requirements#Reliability]]
-# Lab2
-* [[Evaluate architecture alternatives and select candidate architecture|Evaluate architecture alternatives and select candidate architecture]]
+## Lab2
+* [[Evaluation of architecture|Evaluate architecture alternatives and select candidate architecture]]
+### Architecture Diagram
+* [[Map Status Update|Map Status Update]]
+* [[Call Center Subsystem|Call Center Substystem]]
+* [[Information Dispatching|Crisis Alert Dispatching]]
 
