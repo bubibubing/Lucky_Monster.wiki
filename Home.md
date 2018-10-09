@@ -23,6 +23,6 @@
 * [[Evaluation of architecture|Evaluate architecture alternatives and select candidate architecture]]
 ### Architecture Diagram
 * [[Map Status Update|Map Status Update]]
-* [[Call Center Subsystem|Call Center Substystem]]
+* [[Call Center Subsystem|Call Center Subsystem]]
 * [[Information Dispatching|Crisis Alert Dispatching]]
 
