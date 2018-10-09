@@ -19,9 +19,9 @@ Client and server act as different roles and have their own responsibility. Beca
 1. In the CMS system, clients and server are always running concurrently and independently. Therefore, we choose client&server architecture as the candidate which allows the components to be executed in parallel. 
 
 1. This architecture allows easy maintainance of each subsystem.
-   Map
-   Call center: Other staff are allowed to access this system, it is easy to add a group of client with minimal modification on the server side.
-   Info dispatch: It is likely that some other social media will become popular in the future, so a subsystem where adding a new client component is easy to achieve is needed. 
+   * Map
+   * Call center: Other staff are allowed to access this system, it is easy to add a group of client with minimal modification on the server side.
+   * Info dispatch: It is likely that some other social media will become popular in the future, so a subsystem where adding a new client component is easy to achieve is needed. 
 
 
 1. 
