@@ -1,5 +1,6 @@
 ## Candidate architecture
 Client & Server Architecture
+
 Connectors: Communicate through messages
 ## Architecture evaluation
 In client&server architecture, many clients request and receives services from a centralized server. Client computers provide an interface which allows a computer user to request services of the server and to display the results that the server returns. Servers wait for requests from clients and then respond to them. 
