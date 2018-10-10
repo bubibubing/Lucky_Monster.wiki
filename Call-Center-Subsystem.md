@@ -9,7 +9,7 @@ Database access object will interact with the database and exchange the crisis r
 ```
 List<CrisisReport> getCrisisReports(crisis_type, status) {}
 ```
-This method will fetch the crisis reports from the database. The parameters $crisis_type$ and $status$ act like filters and by default are 'all'. 
+This method will fetch the crisis reports from the database. The parameters *crisis_type* and *status* act like filters and by default are 'all'. 
 
 
 ```
