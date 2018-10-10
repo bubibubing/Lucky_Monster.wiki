@@ -2,7 +2,7 @@
 Client & Server Architecture
 
 Connectors: Communicate through messages
-## Architecture evaluation
+## Architecture evaluation - Call Centre
 In client&server architecture, many clients request and receives services from a centralized server. Client computers provide an interface which allows a computer user to request services of the server and to display the results that the server returns. Servers wait for requests from clients and then respond to them. 
 ### Advantages
 1. Centralization of control
@@ -14,7 +14,7 @@ The architecture allows the developer to increase the capacity of clients and se
 1. Maintainability
 Client and server act as different roles and have their own responsibility. Because of the independence between client and server, when the server is replaced, repaired upgraded or even moved, the customer(client) will be minimally affected by that change.
 
-## Reasons
+## Reasons - Information Dispatch
 1. As the number of clients is not large, we implement decoupling and place most of the computation at the server side to achieve well modifiability. In this case, improving detailed functions can be done simply on the specified client or server side without modifying the other parts. 
 
 1. In the CMS system, clients and server are always running concurrently and independently. Therefore, we choose client&server architecture as the candidate which allows the components to be executed in parallel. 
