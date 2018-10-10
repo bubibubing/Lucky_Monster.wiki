@@ -27,7 +27,7 @@ Client and server act as different roles and have their own responsibility. Beca
 1. In the information dispatching subsystem, whenever a crisis record is newly added or modified at either side, the server needs to generate a notification to inform the other subscribing components, which well fits the model of event-based implicit invocation system.
 
 
-##Reasons - Map Update View
+## Reasons - Map Update View
 We choose the Client-Server model as the architecture of Map Status Update subsystem. The subsystem is by its nature a web application. The server serves the web pages for the client (user’s computer) and fetch crisis-related information from the call centre server. The Client-Server model provides following benefits:
 
 Accessibility and Centralization
