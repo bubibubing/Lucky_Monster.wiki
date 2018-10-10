@@ -9,10 +9,10 @@ In client&server architecture, many clients request and receives services from a
 The dedicated server control access, resources and integrity of the data. Hence a program or unauthorized client cannot damage the system. This centralization also facilitates task of updating data or other resources
 
 1. Scalability
-You can increase the capacity of clients and servers separately. Any element can be increased (or enhanced) at any time, or you can add new nodes to the network (clients or servers).
+The architecture allows the developer to increase the capacity of clients and servers separately. Any element can be increased (or enhanced) at any time, or you can add new nodes to the network (clients or servers).
 
 1. Maintainability
-Client and server act as different roles and have their own responsibility. Because of the independency between client and server, when the server is replaced, repaired upgraded or even moved, the customer(client) will be minimally affected by that change.
+Client and server act as different roles and have their own responsibility. Because of the independence between client and server, when the server is replaced, repaired upgraded or even moved, the customer(client) will be minimally affected by that change.
 
 ## Reasons
 1. As the number of clients is not large, we implement decoupling and place most of the computation at the server side to achieve well modifiability. In this case, improving detailed functions can be done simply on the specified client or server side without modifying the other parts. 
