@@ -6,4 +6,6 @@
 Database access object will interact with the database and exchange the crisis report information. 
 
 ### CrisisReportNotification
-This interface will be the *Subject* object implementing the Observer pattern. When the new crisis report created, this interface will notify the subscribed class (connected to both Map and Information dispatch subsystems). The system will call the getCrisisReport method to fetch the newly created crisis report.
+This interface will be the *Subject* object implementing the **Observer design Pattern**. When the new crisis report created, this interface will notify the subscribed class (connected to both Map and Information dispatch subsystems). The system will call the *getCrisisReport* method to fetch the newly created crisis report. 
+
+### 
