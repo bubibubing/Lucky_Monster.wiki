@@ -6,7 +6,7 @@ Connectors: Communicate through messages
 In client&server architecture, many clients request and receives services from a centralized server. Client computers provide an interface which allows a computer user to request services of the server and to display the results that the server returns. Servers wait for requests from clients and then respond to them. 
 ### Advantages
 1. Centralization of control
-The dedicated server control access, resources and integrity of the data. Hence a program or unauthorized client cannot damage the system. This centralization also facilitates task of updating data or other resources
+The dedicated server control access, resources, and integrity of the data. Hence a program or unauthorized client cannot damage the system. This centralization also facilitates the task of updating data or other resources
 
 1. Scalability
 The architecture allows the developer to increase the capacity of clients and servers separately. Any element can be increased (or enhanced) at any time, or you can add new nodes to the network (clients or servers).
@@ -19,10 +19,9 @@ Client and server act as different roles and have their own responsibility. Beca
 
 1. In the CMS system, clients and server are always running concurrently and independently. Therefore, we choose client&server architecture as the candidate which allows the components to be executed in parallel. 
 
-1. This architecture allows easy maintainance of each subsystem.
-   * Map
-   * Call center: Other staff are allowed to access this system, it is easy to add a group of client with minimal modification on the server side.
+1. This architecture allows for easy maintenance of each subsystem.
+
+   * Call center: Other staff are allowed to access this system, it is easy to add a group of clients with minimal modification on the server side.
    * Info dispatch: It is likely that some other social media will become popular in the future, so a subsystem where adding a new client component is easy to achieve is needed. 
 
-
-1. 
+1. In the information dispatching subsystem, whenever a crisis record is newly added or modified at either side, the server needs to generate a notification to inform the other subscribing components, which well fits the model of event-based implicit invocation system.
