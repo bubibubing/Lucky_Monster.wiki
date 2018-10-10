@@ -20,7 +20,7 @@
 * [[Non-Functional Requirements|Non-Functional Requirements]]
   * [[Reliability|Non-Functional Requirements#Reliability]]
 ## Lab2
-* [[Evaluation of architecture|Evaluate architecture alternatives and select candidate architecture]]
+* [[Evaluation of Architecture|Evaluate architecture alternatives and select candidate architecture]]
 ### Architecture Diagram
 * [[Map Status Update|Map Status Update]]
 * [[Call Center Subsystem|Call Center Subsystem]]
