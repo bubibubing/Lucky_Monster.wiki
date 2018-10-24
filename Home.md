@@ -27,7 +27,6 @@
 * [[Information Dispatching|Crisis Alert Dispatching]]
 
 ## Lab3
-### [[Component Diagram|Component Diagram]]
-### Communication Diagram
-### 
-
+* [[Component Diagram|Component Diagram]]
+* Communication Diagram
+* ER Diagram
