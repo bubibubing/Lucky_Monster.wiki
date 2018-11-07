@@ -36,3 +36,4 @@
 ## Lab5
 * Black Box Test
 * White Box Test
+* Demo Sequence
