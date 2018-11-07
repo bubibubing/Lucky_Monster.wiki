@@ -28,13 +28,12 @@ Client and server act as different roles and have their own responsibility. Beca
 
 
 ## Reasons - Map Update View
-We choose the Client-Server model as the architecture of Map Status Update subsystem. The subsystem is by its nature a web application. The server serves the web pages for the client (user’s computer) and fetch crisis-related information from the call centre server. The Client-Server model provides following benefits:
+We choose the Client-Server model as the architecture of Map Status Update subsystem. The subsystem is by its nature a web application. The server serves the web pages for the client (user’s computer) and fetch crisis-related information from the server and other information from external APIs. The Client-Server model provides following benefits:
 
-Accessibility and Centralization
+
+### Accessibility and Centralization
 While rendering and non-critical data processing are done on the client side, server provides a centralized way for data storage and critical data processing. The capability of the server allows multiple concurrent access to the web application, a feature that must be supported by the nature of this application. The server is always on except for unexpected event, supporting access round the clock.
 
-Security
-Unauthorized request will be rejected so as to guard the system against damages and data leakage. The API for getting crisis information provided by Call Centre Subsystem is hidden from client (user’s computer). Thus it will be more difficult to cause damage to data stored on Call Centre Server, enhancing the security level of the whole project.
 
-Scalability
+### Scalability
 Multiple servers, each having its own processing capability, can be added to the system to distribute the workload in case of high volume of requests. The model also makes possible the upgrade of server to more powerful machines.
