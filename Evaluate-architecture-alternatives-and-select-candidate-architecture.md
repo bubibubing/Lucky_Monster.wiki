@@ -37,3 +37,8 @@ While rendering and non-critical data processing are done on the client side, se
 
 ### Scalability
 Multiple servers, each having its own processing capability, can be added to the system to distribute the workload in case of high volume of requests. The model also makes possible the upgrade of server to more powerful machines.
+
+
+### Separation of Concerns
+Besides the advantages of a Client-Server model, the architecture is constructed according to the principle of separation of concerns. The data service provides the data access for the whole application. The Information Layers initializes the crisis-related data and other information that we need to display. When the user wants to change the things displayed, it calls the filter to complete the task. Additionally, the selected crisis will be reflected in the Crisis Detail. The benefits of this includes simplification of development process and better maintainability. For example, if the external API changes, only the Data Service needs to be changed and other parts of the system remain the same.
+
