@@ -1,0 +1,1 @@
+* An explosion occurred at Weng Hock Hardware Pte Ltd, 11 Tuas Avenue 10, Singapore 639135
