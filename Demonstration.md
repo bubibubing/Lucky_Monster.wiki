@@ -6,4 +6,4 @@
 
 ![](https://github.com/bubibubing/Lucky_Monster/raw/master/DemoSequence/map.png)
 
-![](https://github.com/bubibubing/Lucky_Monster/raw/master/DemoSequence/Capture2.PNG)
+![](https://github.com/bubibubing/Lucky_Monster/raw/master/DemoSequence/Capture3.PNG)
