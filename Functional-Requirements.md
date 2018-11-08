@@ -2,38 +2,58 @@
 
 ### Map Status Updates
 
-* 1\. Call centre must be able to provide data to the map system.
-  * 1.1. When a report on an incident is in, call centre must be able to enter caller's name, mobile number, incident's location (in full address with postal code and building unit number when the caller has knowledge of such information) and type of assistance requested (Emergency Ambulance, Rescue and Evacuation, Fire-FIghting, of Gas Leak Control) into the form provided by system.
-  * 1.2. After the incident report form is submitted by call centre, the system must save the information into the database and display an incident icon on the map UI.
-* 2\. The map must display the appropriate information.
-  * 2.1. The map must be able to display incident's icon(s) on the map UI.
-    * 2.1.1.The incident icon must correspond to incident type.
-    * 2.1.2.Red cross sign for incident requiring Emergency Ambulance.
-    * 2.1.3.Emergency exit sign for incident requiring Rescue and Evacuation.
-    * 2.1.4.Fire sign for incident requiring Fire-fighting.
-    * 2.1.5.Biohazard sign for incident requiring Gas Leak Control
-  * 2.2. The map must be able to display current weather with temperature and humidity information.
-  * 2.3. The map must be able to display air PSI information classified by location.
-  * 2.4. The map must be able to display road status information classified by location.
-  * 2.5. The map must be able to display Dengue Cases information classified by Area
-  * 2.6. The map must be able to display location of Emergency Shelters throughout Singapore.
-    2.6.1. The system must be able to display the direction from user's current location to the nearest Emergency Shelter location when required by user.
-  * 2.7. The map must be able to display location of Hospitals and Polyclinics throughout Singapore.
-    2.7.1. The system must be able to display the direction from user's current location to the nearest Hospitals and Polyclinics location when required by user.
-  * 2.8. The map must be able to display location of Government Agencies in charge of handling incidents.
-* 3\. Users must be able to filter what information they want to see on the map.
-  * 3.1. System must provide a list of information types (Every incidents in general, Emergency Ambulance incidents, Rescue and Evacuation incidents, Fire-fighting incidents, Gas Leak incidents, weather, PSI, road status, dengue cases, emergency shelters, hospitals and polyclinics, or government agencies).
-  * 3.2. User can choose up to 5 types of information that the user wish to be displayed by the system.
-* 4\. Users must be able to hover over an incident event and read a summary from a popup.
-  * 4.1. If user is using PC, user must be able to view an incident summary by hovering the mouse pointer on the incident icon on the map UI.
-    * 4.1.1. The incident summary must contain incident type, incident's exact location, and incident status.
-  * 4.2. If user is using mobile device, user must be able to view an incident summary by clicking once on the incident icon on the map UI.
-    * 4.2.1\. The incident summary must contain incident type, incident's exact location, and incident status.
-* 5\. Users must be able to click on an event to see the full details of the event in a new window.
-  * 5.1. If user is using PC, user must be able to view an incident's full detail  by clicking to the incident icon on the map UI.
-    * 5.1.1. The incident's full detail must contain incident type, incident's exact location, incident status, agencies dispatched, and nearest hospitals and polyclinics. (or Emergency Shelters in case of nationwide disaster).
-  * 5.2. If user is using mobile device, user must be able to view an incident's full detail by clicking twice on the incident icon on the map UI.
-    * 5.2.1. The incident summary must contain incident type, incident's exact location, incident status, agencies dispatched, and nearest hospitals and polyclinics. (or Emergency Shelters in case of nationwide disaster).
+=======
+* 1\. The map must display the appropriate information.
+  * 1.1. The map must be able to display incident’s icon(s) on the map UI.
+    * 1.1. The incident icon must correspond to incident type.
+    * 1.1.2. The incident icon must correspond to incident type.
+    * 1.1.3. Fire icon for incident requiring Fire-fighting.
+    * 1.1.4. Skull icon for incident requiring Gas Leak Control.
+    * 1.1.5. Biohazard icon for Disease incident.
+    * 1.1.6. Warning icon for Other type incident.
+    * 1.1.7. Tent icon for Bomb Shelters.
+  * 1.2. The map must be able to display current weather with temperature and humidity information.
+  * 1.3. The map must be able to display air PSI information classified by location.
+* 2\. Users must be able to filter what information they want to see on the map.
+  * 2.1. System must provide a list of information types (Every incidents in general, Fire-fighting incidents, Gas Leak incidents, disease incidents, weather temperature, PSI, or emergency shelters locations).
+  * 2.2. User can choose up to arbitrary number of types of information that the user wish to be displayed by the system.
+* 3\. Users must be able to read a summary from every type of incidents chosen by the user.
+  * 3.1. For fire, gas leak, and disease type of incident, the incident summary must contain incident type and incident’s exact location.
+    * 3.1.1. Incident’s type is the in the format <Type>@<Postal Code>. Eg. Gas Leak @ 636960
+      * 3.1.1.1. Type is Fire, Gas Leak, Disease, or Others
+    * 3.1.2. Incident’s exact location is in the format of Singapore’s address
+  * 3.2. For others, temp, bomb shelter, and PSI, no incident summary shall be displayed 
+* 4\. Users must be able to click on an event to see the full details of the event from a side panel.
+  * 4.1. For fire, gas leak, and disease type of incident, the incident’s full detail must contain incident type, incident’s exact location, incident’s description, incidents’ casualty, incident status, incident’s time, assistance dispatched, and name of incident’s reporter. 
+    * 4.1.1. Incident’s type is in <Type> format.
+      * 4.1.1.1. Type is Fire, Gas Leak, Disease, or Others.
+    * 4.1.2. Incident’s description is the in the format <Type>@<Postal Code>. Eg. Gas Leak @ 636960
+      * 1. Type is Fire, Gas Leak, Disease, or Others
+    * 4.1.3. Incident’s casualty is in integer format.
+    * 4.1.4. Incident’s status is either U, I or S.
+      * 1. U is for Unhandled.
+      * 2. I is for In Progress.
+      * 3. S is for Solved.
+    * 4.1.5. Incident’s time is in format dd/mm/yyyy hour:minute.
+    * 4.1.6. Incident’s assistance dispatched is in integer.
+    * 4.1.7. Incident’s name of reporter is in String.
+ * 4.2. For others, temp, bomb shelter, and PSI, these icons will be unclickable  
+* 5\. Users must be able to click on an incident’s summary on left panel to see the full details of the event from a side panel.
+  * 5.1. For fire, gas leak, and disease type of incident, the incident’s full detail must contain incident type, incident’s exact location, incident’s description, incidents’ casualty, incident status, incident’s time, assistance dispatched, and name of incident’s reporter. 
+    * 5.1.1. Incident’s type is in <Type> format.
+      * 5.1.1.1. Type is Fire, Gas Leak, Disease, or Others.
+    * 5.1.2. Incident’s description is the in the format <Type>@<Postal Code>. Eg. Gas Leak @ 636960
+      * 5.1.2.1. Type is Fire, Gas Leak, Disease, or Others
+    * 5.1.3. Incident’s casualty is in integer format.
+    * 5.1.4. Incident’s status is either U, I or S.
+      * 5.1.4.1. U is for Unhandled.
+      * 5.1.4.2. I is for In Progress.
+      * 5.1.4.3. S is for Solved.
+    * 5.1.5. Incident’s time is in format dd/mm/yyyy hour:minute.
+    * 5.1.6. Incident’s assistance dispatched is in integer.
+    * 5.1.7. Incident’s name of reporter is in String.
+  * 5.2. For others, temp, bomb shelter, and PSI, there will not be any summary.
+
 * 6\. PM must be able to login to the system and see related information that is not made public.
   * 6.1. PM must be able to login to system.
   * 6.2. PM must be able to see information not made public.
