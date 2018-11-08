@@ -1,4 +1,5 @@
 ## Architecture Diagram of Map Status Update Subsystem
+![](https://github.com/bubibubing/Lucky_Monster/raw/master/AnalysisModel/System%20Component%20Diagram.png)
 ![](https://raw.githubusercontent.com/bubibubing/Lucky_Monster/master/AnalysisModel/architecture(map).JPG)
 
 ## System Interface Design
