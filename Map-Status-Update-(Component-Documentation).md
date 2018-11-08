@@ -27,7 +27,7 @@ Here are the list of functions and there respective documentations.
 **function getCrisisType():**	
 ```
 '''
-This **function checks gets CrisisType data from an API.
+This function checks gets CrisisType data from an API.
 Args:
         None
 Returns: 
@@ -38,7 +38,7 @@ Returns:
 **function getCrisis():**
 ```
 '''
-This **function gets Crisis data from an API.
+This function gets Crisis data from an API.
 
 	Args:
 		None
@@ -51,7 +51,7 @@ This **function gets Crisis data from an API.
 **function getCrisisAndType():**
 ```
 '''
-This **function uses Promise to carry out getCrisisType() and getCrisis() from the respective APIs at the same time.
+This function uses Promise to carry out getCrisisType() and getCrisis() from the respective APIs at the same time.
 
 	Args:
 		Nothing
@@ -65,7 +65,7 @@ This **function uses Promise to carry out getCrisisType() and getCrisis() from t
 **function getTemperature():**
 ```
 '''
-This **function gets Raw Temperature data from an API.
+This function gets Raw Temperature data from an API.
 
 	Args:
 		Nothing
@@ -78,7 +78,7 @@ This **function gets Raw Temperature data from an API.
 **function getRawShelter():**
 ```
 '''
-This **function gets Raw Shelter data from an API.
+This function gets Raw Shelter data from an API.
 
 	Args:
 		Nothing
@@ -91,7 +91,7 @@ This **function gets Raw Shelter data from an API.
 **function getPsi():**
 ```
 '''
-This **function gets Raw PSI data from an API.
+This function gets Raw PSI data from an API.
 
 	Args:
 		Nothing
@@ -104,7 +104,7 @@ This **function gets Raw PSI data from an API.
 **function parseCrisisAndType(type, crisis):
 '''
 ```'
-This **function takes the array arguments, processes the data such that each Crisis corresponds to its respective CrisisType, finds the latitude and longitude for each Crisis location and then adds the Crisis objects (containing all the other Crisis information as well such as name and description) into an array to be returned.
+This function takes the array arguments, processes the data such that each Crisis corresponds to its respective CrisisType, finds the latitude and longitude for each Crisis location and then adds the Crisis objects (containing all the other Crisis information as well such as name and description) into an array to be returned.
 
 	Args:
 		type (array of CrisisType): The types of crisis in the system
@@ -118,7 +118,7 @@ This **function takes the array arguments, processes the data such that each Cri
 **function parseRawWeather(raw):
 '''
 ```'
-This **function takes the RawTemp object argument, processes the data such that each Temperature object contains the location of the station and also the temperature reading and then adds the Temperature objects into an array to be returned.
+This function takes the RawTemp object argument, processes the data such that each Temperature object contains the location of the station and also the temperature reading and then adds the Temperature objects into an array to be returned.
 
 	Args:
 		raw (RawWeather object): All of the weather data taken from the API
@@ -131,7 +131,7 @@ This **function takes the RawTemp object argument, processes the data such that 
 **function parseRawShelter(raw):
 '''
 ```'
-This **function takes the RawShelter object argument, processes the data to find the latitude and longitude for each Shelter location and then adds the Shelter objects (containing all the other Shelter information as well such as name and description) into an array to be returned.
+This function takes the RawShelter object argument, processes the data to find the latitude and longitude for each Shelter location and then adds the Shelter objects (containing all the other Shelter information as well such as name and description) into an array to be returned.
 
 	Args:
 		raw (RawShelter object): All of the shelter data taken from the API
@@ -144,7 +144,7 @@ This **function takes the RawShelter object argument, processes the data to find
 **function parseRawPsi(raw):
 '''
 ```'
-This **function takes the RawShelter object argument, processes the data such that each Psi object contains the location and reading of the psi and then adds the Psi objects into an array to be returned.
+This function takes the RawShelter object argument, processes the data such that each Psi object contains the location and reading of the psi and then adds the Psi objects into an array to be returned.
 
 	Args:
 		raw (RawPsi object): All of the PSI data taken from the API
@@ -183,7 +183,7 @@ When a Crisis in the crisis list is selected and the map's zoom is less than 15,
 **function  getCrises():**
 ```
 '''
-This **function makes use of the getCrisisAndType() function, parses the variables returned into the parseCrisisAndType(type, crisis) **function and adds each of the Crisis object into an array of Crisis objects named “crises” . Afterwards, the initCrisisLayers() **function is called.
+This function makes use of the getCrisisAndType() function, parses the variables returned into the parseCrisisAndType(type, crisis) **function and adds each of the Crisis object into an array of Crisis objects named “crises” . Afterwards, the initCrisisLayers() **function is called.
 
 	Args:
 		Nothing
@@ -196,7 +196,7 @@ This **function makes use of the getCrisisAndType() function, parses the variabl
 **function  getTemps():**
 ```
 '''
-This **function makes use of the getTemperature() function, parses the variable returned into the parseRawWeather(raw) **function and adds each of the Weather object into an array of Weather objects named “temps” . Afterwards, the initTempLayer() **function is called.
+This function makes use of the getTemperature() function, parses the variable returned into the parseRawWeather(raw) **function and adds each of the Weather object into an array of Weather objects named “temps” . Afterwards, the initTempLayer() **function is called.
 
 	Args:
 		Nothing
@@ -209,7 +209,7 @@ This **function makes use of the getTemperature() function, parses the variable 
 **function  getShelters():**
 ```
 '''
-This **function makes use of the getRawShelter() function, parses the variable returned into the parseRawShelter(raw) **function and adds each of the Shelter object into an array of Shelter objects named “shelters” . Afterwards, the initShelterLayer() **function is called.
+This function makes use of the getRawShelter() function, parses the variable returned into the parseRawShelter(raw) **function and adds each of the Shelter object into an array of Shelter objects named “shelters” . Afterwards, the initShelterLayer() **function is called.
 
 	Args:
 		Nothing
@@ -222,7 +222,7 @@ This **function makes use of the getRawShelter() function, parses the variable r
 **function  getPsi():**
 ```
 '''
-This **function makes use of the getPsi() function, parses the variable returned into the parseRawPsi(raw) **function and adds each of the Psi object into an array of Psi objects named “psis” . Afterwards, initPsiLayer() **function is called.
+This function makes use of the getPsi() function, parses the variable returned into the parseRawPsi(raw) **function and adds each of the Psi object into an array of Psi objects named “psis” . Afterwards, initPsiLayer() **function is called.
 
 	Args:
 		Nothing
@@ -235,7 +235,7 @@ This **function makes use of the getPsi() function, parses the variable returned
 **function  getUserLocation():**
 ```
 '''
-This **function grabs the user’s current location and the position is parsed into the initUserLocation(position) **function to carry out the function.
+This function grabs the user’s current location and the position is parsed into the initUserLocation(position) **function to carry out the function.
 
 	Args:
 		Nothing
@@ -300,7 +300,7 @@ For each Psi object in the psi array, this **function creates a marker with the 
 **function initUserLocation(position):**
 ```
 '''
-This **function takes the position argument, creates a marker with the user icon and places it onto the map based on the position’s location and binds a popup with the text “Your Current Location”.
+This function takes the position argument, creates a marker with the user icon and places it onto the map based on the position’s location and binds a popup with the text “Your Current Location”.
 
 	Args:
 		position (Position object): The user’s current location
