@@ -21,7 +21,7 @@
 ***
 
 ## Dialog Map
-![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Dialog%20Map%20Draft%20%231.png)
+![](https://raw.githubusercontent.com/bubibubing/Lucky_Monster/master/AnalysisModel/dialog.jpeg)
 
 ***
 ## State Transition Diagram
