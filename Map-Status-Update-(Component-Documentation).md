@@ -21,8 +21,8 @@ This function gets Crisis data from an API.
 
     	Returns:
 array of Crisis objects
-	''
-
+	'''
+```
 function getCrisisAndType():
 	'''
 This function uses Promise to carry out getCrisisType() and getCrisis() from the respective APIs at the same time.
