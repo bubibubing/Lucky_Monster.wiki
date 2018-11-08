@@ -1,27 +1,57 @@
-```
-function getCrisisType():
-	'''
-	This function checks gets CrisisType data from an API.
+Imports:
+* @angular
+* @asymmetrik/ngx-leaflet
+* leaflet
+* rxjs
+* zone.js/dist/zone
+* zone.js/dist/zone-testing
+* ./app.component
+* ./app-routing.module
+* ./app/app.module
+* ./crisis-detail/crisis-detail.component
+* ./crisis-layer/crisis-layer.component
+* ./crisis-list/crisis-list.component
+* ./custom-maker
+* ./data
+* ./data.service
+* ./environments/environment
+* ./map/custom-marker
+* ./map/map.component
 
-	Args:
-        	nothing
 
-    	Returns: 
-		array of CrisisType objects
-	'''
+***
+
+
+
+
+
+Functions documentations: 
+
+Here are the list of functions and there respective documentations: 
+
+
+**function getCrisisType():**	
+```
+'''
+This function checks gets CrisisType data from an API.
+Args:
+        nothing
+Returns: 
+	array of CrisisType objects
+'''
 ```
 
+**function getCrisis():**
 ```
-function getCrisis():
-	'''
+'''
 This function gets Crisis data from an API.
 
 	Args:
         	nothing
 
     	Returns:
-array of Crisis objects
-	'''
+        	array of Crisis objects
+'''
 ```
 function getCrisisAndType():
 	'''
