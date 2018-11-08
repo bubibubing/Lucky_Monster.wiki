@@ -1,25 +1,3 @@
-= Test
-
-
-import @angular
-import @asymmetrik/ngx-leaflet
-import leaflet
-import rxjs
-import zone.js/dist/zone
-import zone.js/dist/zone-testing
-import ./app.component
-import ./app-routing.module
-import ./app/app.module
-import ./crisis-detail/crisis-detail.component
-import ./crisis-layer/crisis-layer.component
-import ./crisis-list/crisis-list.component
-import ./custom-maker
-import ./data
-import ./data.service
-import ./environments/environment
-import ./map/custom-marker
-import ./map/map.component
-
 function getCrisisType():
 	'''
 This function checks gets CrisisType data from an API.
