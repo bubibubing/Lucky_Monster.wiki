@@ -1,8 +1,9 @@
 ## Map Update System
-![](https://github.com/bubibubing/Lucky_Monster/blob/master/component%20diagram/CMS%20UI%20-%20Page%207.png)
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Mapcomdiagram.png
+)
 
 ## Call Center Operation
-![](https://github.com/bubibubing/Lucky_Monster/blob/master/component%20diagram/CMS%20UI%20-%20Page%205.png)
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/CCScomdiagram.png)
 
 ## Information Dispatching System
-![](https://github.com/bubibubing/Lucky_Monster/blob/master/component%20diagram/CMS%20UI%20-%20Page%206.png)
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/IDScomdiagram.png)
