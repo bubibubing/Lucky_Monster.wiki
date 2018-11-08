@@ -2,4 +2,5 @@
 ![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/CrisisAlartServer.png)
 
 ![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/CrisisAlertServerSubtype1.png)
-
+## Information Dispatch Design
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Information Dispatch Design.pdf)
