@@ -298,8 +298,8 @@ For each Psi object in the psi array, this **function creates a marker with the 
 ```
 
 **function initUserLocation(position):**
+```
 '''
-```'
 This **function takes the position argument, creates a marker with the user icon and places it onto the map based on the position’s location and binds a popup with the text “Your Current Location”.
 
 	Args:
@@ -311,8 +311,9 @@ This **function takes the position argument, creates a marker with the user icon
 ```
 
 **function onClickMarker(marker):**
+```
 '''
-```'
+
 When a marker is clicked on, this **function opens the popup bound to the marker.
 
 	Args:
@@ -325,7 +326,7 @@ When a marker is clicked on, this **function opens the popup bound to the marker
 
 **function onClickCheckbox1(index):**
 '''
-```'
+```
 Depending on the checkbox selected, which corresponds to a type of crisis, this **function displays only the crisis with the selected crisis type on the map and crisis list.
 
 	Args:
@@ -337,8 +338,8 @@ Depending on the checkbox selected, which corresponds to a type of crisis, this 
 ```
 
 **function onClickCheckbox2(index):**
+```
 '''
-```'
 Depending on the checkbox selected, which corresponds to the other 3 types of data (temperature, shelter, psi), this **function displays only the selected type of data on the map.
 
 	Args:
