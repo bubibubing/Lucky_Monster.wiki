@@ -30,7 +30,7 @@
 * [[Component Diagram|Component Diagram]]
 * [[Communication Diagram|Communication Diagram]]
 * ER Diagram
-* Component Documentation (MSU)
+* [[A|Component Documentation (MSU)]]
 
 ## Lab4
 
