@@ -44,7 +44,7 @@ This **function gets Crisis data from an API.
 		None
 
 	Returns:
-				array of Crisis objects
+		array of Crisis objects
 '''
 ```
 
