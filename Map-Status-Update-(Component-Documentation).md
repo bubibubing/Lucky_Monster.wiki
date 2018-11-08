@@ -325,8 +325,8 @@ When a marker is clicked on, this **function opens the popup bound to the marker
 ```
 
 **function onClickCheckbox1(index):**
-'''
 ```
+'''
 Depending on the checkbox selected, which corresponds to a type of crisis, this **function displays only the crisis with the selected crisis type on the map and crisis list.
 
 	Args:
