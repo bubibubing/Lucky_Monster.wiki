@@ -22,7 +22,7 @@
     * 3.1.2. Incident’s exact location is in the format of Singapore’s address
   * 3.2. For others, temp, bomb shelter, and PSI, no incident summary shall be displayed 
 * 4\. Users must be able to click on an event to see the full details of the event from a side panel.
-  * 4.1. For fire, gas leak, and disease type of incident, the incident’s full detail must contain incident type, incident’s exact location, incident’s description, incidents’ casualty, incident status, incident’s time, assistance dispatched, and name of incident’s reporter. 
+  * 4.1. For fire, gas leak, and disease type of incident, the full detail of the incident must contain incident type, incident’s exact location, incident’s description, incidents’ casualty, incident status, incident’s time, assistance dispatched, and name of incident’s reporter. 
     * 4.1.1. Incident’s type is in <Type> format.
       * 4.1.1.1. Type is Fire, Gas Leak, Disease, or Others.
     * 4.1.2. Incident’s description is the in the format <Type>@<Postal Code>. Eg. Gas Leak @ 636960
