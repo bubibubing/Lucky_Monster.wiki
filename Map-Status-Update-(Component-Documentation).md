@@ -1,14 +1,17 @@
+```
 function getCrisisType():
 	'''
-This function checks gets CrisisType data from an API.
+	This function checks gets CrisisType data from an API.
 
 	Args:
         	nothing
 
-    	Returns:
-array of CrisisType objects
-	''
+    	Returns: 
+		array of CrisisType objects
+	'''
+```
 
+```
 function getCrisis():
 	'''
 This function gets Crisis data from an API.
