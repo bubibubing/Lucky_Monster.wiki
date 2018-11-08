@@ -2,10 +2,9 @@
 
 ### Map Status Updates
 
-=======
 * 1\. The map must display the appropriate information.
   * 1.1. The map must be able to display incident’s icon(s) on the map UI.
-    * 1.1. The incident icon must correspond to incident type.
+    * 1.1.1. The incident icon must correspond to incident type.
     * 1.1.2. The incident icon must correspond to incident type.
     * 1.1.3. Fire icon for incident requiring Fire-fighting.
     * 1.1.4. Skull icon for incident requiring Gas Leak Control.
@@ -28,12 +27,12 @@
     * 4.1.1. Incident’s type is in <Type> format.
       * 4.1.1.1. Type is Fire, Gas Leak, Disease, or Others.
     * 4.1.2. Incident’s description is the in the format <Type>@<Postal Code>. Eg. Gas Leak @ 636960
-      * 1. Type is Fire, Gas Leak, Disease, or Others
+      * 4.1.2.1. Type is Fire, Gas Leak, Disease, or Others
     * 4.1.3. Incident’s casualty is in integer format.
     * 4.1.4. Incident’s status is either U, I or S.
-      * 1. U is for Unhandled.
-      * 2. I is for In Progress.
-      * 3. S is for Solved.
+      * 4.1.4.1. U is for Unhandled.
+      * 4.1.4.2. I is for In Progress.
+      * 4.1.4.3. S is for Solved.
     * 4.1.5. Incident’s time is in format dd/mm/yyyy hour:minute.
     * 4.1.6. Incident’s assistance dispatched is in integer.
     * 4.1.7. Incident’s name of reporter is in String.
