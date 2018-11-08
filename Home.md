@@ -28,7 +28,7 @@
 
 ## Lab3
 * [[Component Diagram|Component Diagram]]
-* Communication Diagram
+* [[Communication Diagram|Communication Diagram]]
 * ER Diagram
 
 ## Lab4
