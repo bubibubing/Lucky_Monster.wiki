@@ -1,7 +1,6 @@
 ## Functional Requirements
 
-### Map Status Updates
-
+### Map Status Update
 * 1\. The map must display the appropriate information.
   * 1.1. The map must be able to display incident’s icon(s) on the map UI.
     * 1.1.1. The incident icon must correspond to incident type.
@@ -36,7 +35,7 @@
     * 4.1.5. Incident’s time is in format dd/mm/yyyy hour:minute.
     * 4.1.6. Incident’s assistance dispatched is in integer.
     * 4.1.7. Incident’s name of reporter is in String.
- * 4.2. For others, temp, bomb shelter, and PSI, these icons will be unclickable  
+  * 4.2. For others, temp, bomb shelter, and PSI, these icons will be unclickable  
 * 5\. Users must be able to click on an incident’s summary on left panel to see the full details of the event from a side panel.
   * 5.1. For fire, gas leak, and disease type of incident, the incident’s full detail must contain incident type, incident’s exact location, incident’s description, incidents’ casualty, incident status, incident’s time, assistance dispatched, and name of incident’s reporter. 
     * 5.1.1. Incident’s type is in <Type> format.
@@ -52,7 +51,6 @@
     * 5.1.6. Incident’s assistance dispatched is in integer.
     * 5.1.7. Incident’s name of reporter is in String.
   * 5.2. For others, temp, bomb shelter, and PSI, there will not be any summary.
-
 * 6\. PM must be able to login to the system and see related information that is not made public.
   * 6.1. PM must be able to login to system.
   * 6.2. PM must be able to see information not made public.
@@ -61,7 +59,7 @@
   * 7.1. Locations of government and non-government agencies that handle a crisis should be displayed in the system
     * 7.1.1. Government agencies are Ministry of Defence, Ministry of Finance, Ministry of Health, Ministry of Manpower, Ministry of the Environment and Water Resources, and Ministry of Transport
     * 7.1.2. Non-government agencies are Crisis Relief Society, Mercy Relief, and Red Cross
-### Call Center
+### Call Center System
 * 8\. Call center operators must log in to the system
   * 8.1. Call center operators must use their real names as their usernames
   * 8.2. Call center operators must log in to the system using their user ID and password
