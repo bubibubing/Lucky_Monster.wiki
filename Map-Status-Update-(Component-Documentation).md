@@ -313,7 +313,6 @@ This function takes the position argument, creates a marker with the user icon a
 **function onClickMarker(marker):**
 ```
 '''
-
 When a marker is clicked on, this **function opens the popup bound to the marker.
 
 	Args:
