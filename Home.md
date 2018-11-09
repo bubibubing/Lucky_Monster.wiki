@@ -29,7 +29,7 @@
 ## Lab3
 * [[Component Diagram|Component Diagram]]
 * [[Communication Diagram|Communication Diagram]]
-* ER Diagram
+* [[ER Diagram|Analysis Model#er-diagram]]
 * [[Component Documentation (MSU)|Map Status Update (Component Documentation)]]
 
 ## Lab4
