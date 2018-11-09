@@ -1,5 +1,6 @@
 ## Architecture Diagram
-![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Picture1.png)
+* **MVC architecture**
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/SubSystemMVC.png)
 
 ## Subsystem Interface Design
 ### Database Access Object
