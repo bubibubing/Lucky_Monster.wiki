@@ -28,7 +28,7 @@ Client and server act as different roles and have their own responsibility. Beca
 
 
 ## Reasons - Map Update View
-We choose the Client-Server model as the architecture of Map Status Update subsystem. The subsystem is by its nature a web application. The server serves the web pages for the client (user’s computer) and fetch crisis-related information from the server and other information from external APIs. The Client-Server model provides following benefits:
+We choose the Client-Server model as the architecture of Map Status Update subsystem. The subsystem is by its nature a web application. The server serves the web pages for the client (user’s computer) and fetch crisis-related information from the server and other information from external APIs. Our architecture model has following characteristics:
 
 
 ### Accessibility and Centralization
@@ -39,6 +39,6 @@ While rendering and non-critical data processing are done on the client side, se
 Multiple servers, each having its own processing capability, can be added to the system to distribute the workload in case of high volume of requests. The model also makes possible the upgrade of server to more powerful machines.
 
 
-### Separation of Concerns
-Besides the advantages of a Client-Server model, the architecture is constructed according to the principle of separation of concerns. The data service provides the data access for the whole application. The Information Layers initializes the crisis-related data and other information that we need to display. When the user wants to change the things displayed, it calls the filter to complete the task. Additionally, the selected crisis will be reflected in the Crisis Detail. The benefits of this includes simplification of development process and better maintainability. For example, if the external API changes, only the Data Service needs to be changed and other parts of the system remain the same.
+### A Model-View-Controller Model
+Besides the advantages of a Client-Server model, the architecture is constructed according to Model-View-Controller. The model is the data received from map server and the markers which are made according to crisis reports from call centre and will be displayed on map. The view means the presentation of the model in some format. The controller receives user input and manipulates the data model objects. For example, when user wants to filter out some types of crisis and uncheck the checkbox, controller will remove the corresponding markers and the change will be reflected in the view. This model decouples the major components in our subsystem, achieving high cohesion and low coupling. This in turn allows efficient code reuse and makes maintenance easy.
 
