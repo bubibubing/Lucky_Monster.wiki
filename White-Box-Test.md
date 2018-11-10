@@ -1,3 +1,4 @@
+### Call Center Subsystem
 * **validate(self,data)**
 
 ![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Screen%20Shot%202018-11-08%20at%2011.51.24%20PM.png)
@@ -46,7 +47,7 @@
 
 </div>
 
-* getqueryset(self):
+* get_queryset(self):
 ![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Screen%20Shot%202018-11-08%20at%2011.51.38%20PM.png)
 
 ![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/CMS%20UI%20-%20Page%204.png)
