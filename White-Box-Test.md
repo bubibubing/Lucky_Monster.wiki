@@ -1,7 +1,7 @@
 * **validate(self,data)**
 
 ![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Screen%20Shot%202018-11-08%20at%2011.51.24%20PM.png)
-
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/CMS%20UI%20-%20Page%208%20(1).png)
 <table border=0 cellpadding=0 cellspacing=0 width=660 style='border-collapse:
  collapse;table-layout:fixed;width:495pt'>
  <col width=87 style='width:65pt'>
@@ -46,10 +46,10 @@
 
 </div>
 
+* getqueryset(self):
 ![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Screen%20Shot%202018-11-08%20at%2011.51.38%20PM.png)
 
-* 
-
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/CMS%20UI%20-%20Page%204.png)
 
 <table border=0 cellpadding=0 cellspacing=0 width=660 style='border-collapse:
  collapse;table-layout:fixed;width:495pt'>
