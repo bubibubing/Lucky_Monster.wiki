@@ -256,7 +256,7 @@
 
 ### Map Status Update
 
-* Filter Click
+* **Filter Click**
 
 <table border=0 cellpadding=0 cellspacing=0 width=671 style='border-collapse:
  collapse;table-layout:fixed;width:503pt'>
@@ -390,7 +390,8 @@
  <![endif]>
 </table>
 
-* Click Incident’s summary on left panel 
+* **Click on icon**
+
 
 <table border=0 cellpadding=0 cellspacing=0 width=671 style='border-collapse:
  collapse;table-layout:fixed;width:503pt'>
@@ -400,9 +401,30 @@
  <col width=161 style='mso-width-source:userset;mso-width-alt:5162;width:121pt'>
  <col width=87 style='width:65pt'>
  <tr height=21 style='height:16.0pt'>
-  <td colspan=4 height=21 class=xl65 width=584 style='height:16.0pt;width:438pt'>Test
-  Cases</td>
-  <td width=87 style='width:65pt'></td>
+  <td colspan=2 height=21 class=xl65 width=238 style='height:16.0pt;width:178pt'>Test
+  Case ID</td>
+  <td colspan=3 class=xl65 width=433 style='width:325pt'>4</td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td colspan=2 height=21 class=xl65 style='height:16.0pt'>Feature to be
+  tested:</td>
+  <td colspan=3 class=xl65>Click Icons</td>
+ </tr>
+ <tr height=163 style='mso-height-source:userset;height:122.0pt'>
+  <td colspan=2 height=163 class=xl65 style='height:122.0pt'>Critieria:</td>
+  <td colspan=3 class=xl66 width=433 style='width:325pt'>The test is passed
+  if:<br>
+    1. User click on icons<br>
+    2. Map displays the full message of the crisis<br>
+    Else:<br>
+    3. Map does not display the full message of the crisis<br>
+    (In our 'Fire','Gas Leak', 'Disease','Others' are valid icons;<span
+  style='mso-spacerun:yes'>  </span><br>
+    'Temp', 'Bomb Shelter', 'PSI' icons will develop in the future)</td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td colspan=4 height=21 class=xl65 style='height:16.0pt'>Test Cases</td>
+  <td></td>
  </tr>
  <tr height=21 style='height:16.0pt'>
   <td height=21 class=xl67 style='height:16.0pt'>S/No.</td>
@@ -518,7 +540,8 @@
  <![endif]>
 </table>
 
-* Click on 
+* **Click Incident’s summary on left panel**
+
 
 <table border=0 cellpadding=0 cellspacing=0 width=671 style='border-collapse:
  collapse;table-layout:fixed;width:503pt'>
@@ -530,7 +553,7 @@
  <tr height=21 style='height:16.0pt'>
   <td colspan=2 height=21 class=xl65 width=238 style='height:16.0pt;width:178pt'>Test
   Case ID</td>
-  <td colspan=3 class=xl65 width=433 style='width:325pt'>4</td>
+  <td colspan=3 class=xl65 width=433 style='width:325pt'>5</td>
  </tr>
  <tr height=21 style='height:16.0pt'>
   <td colspan=2 height=21 class=xl65 style='height:16.0pt'>Feature to be
@@ -669,5 +692,8 @@
  </tr>
  <![endif]>
 </table>
+
+
+
 ### Infomation Dispatching Subsystem
 
