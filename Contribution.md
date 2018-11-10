@@ -42,5 +42,5 @@ Social Media Test Cases|Xie Zesheng
 Email Code and Documentations|Li Huimin
 Email Test Cases|Li Huimin
 ER Diagram|Kell
-Communication Diagrams|Cao Liu
+Communication Diagram|Cao Liu
 Test Script|Kell
