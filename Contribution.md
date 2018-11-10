@@ -22,6 +22,24 @@ Map Status Update Subsystem|-
 ----|----
 
 
-###Informatioin Dispatching Subsystem
+### Informatioin Dispatching Subsystem
 Information Dispatching Subsystem|-
-----|----
+Decision Table|Li Huimin, Xie Zesheng
+Functional Requirements|Li Huimin, Xie Zesheng
+Non-functional Requirements|Li Huimin
+Use Case Model|Xie Zesheng
+Use Case|Xie Zesheng
+Candidate Achitecture & Reason of selection|Li Huimin, Xie Zesheng
+Documentation of Information Dispatch Design|Li Huimin, Xie Zesheng
+SMS UI, Social Media Post UI|Xie Zesheng
+Status Report UI|Li Huimin
+Candidate Achitecture Diagram|Li Huimin, Xie Zesheng
+SMS Code and Documentations|Xie Zesheng
+SMS Test Cases|Xie Zesheng
+Social Media Code and Documentations|Xie Zesheng
+Social Media Test Cases|Xie Zesheng
+Email Code and Documentations|Li Huimin
+Email Test Cases|Li Huimin
+ER Diagram|Kell
+Communication Diagrams|Cao Liu
+Test Script|Kell
