@@ -7,7 +7,7 @@
 ***
 
 ## Data Flow Diagram
-![](https://www.lucidchart.com/publicSegments/view/5eb4f6c7-3178-4125-a38e-79eeaabd1307/image.png)
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/DataFlowDiagram.png)
 
 ***
 
