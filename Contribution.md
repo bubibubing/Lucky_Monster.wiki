@@ -24,6 +24,7 @@ Map Status Update Subsystem|-
 
 ### Informatioin Dispatching Subsystem
 Information Dispatching Subsystem|-
+----|----
 Decision Table|Li Huimin, Xie Zesheng
 Functional Requirements|Li Huimin, Xie Zesheng
 Non-functional Requirements|Li Huimin
