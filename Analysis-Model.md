@@ -7,7 +7,7 @@
 ***
 
 ## Data Flow Diagram
-![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/DataFlowDiagram.png)
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/DataFlowDIagram.png)
 
 ***
 
