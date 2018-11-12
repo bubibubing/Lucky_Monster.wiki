@@ -2,9 +2,9 @@
 Client & Server Architecture
 
 Connectors: Communicate through messages
-## Architecture evaluation - Call Centre
+## Reasons - Call Centre
 In client&server architecture, many clients request and receives services from a centralized server. Client computers provide an interface which allows a computer user to request services of the server and to display the results that the server returns. Servers wait for requests from clients and then respond to them. 
-### Advantages
+
 1. Centralization of control
 The dedicated server control access, resources, and integrity of the data. Hence a program or unauthorized client cannot damage the system. This centralization also facilitates the task of updating data or other resources
 
