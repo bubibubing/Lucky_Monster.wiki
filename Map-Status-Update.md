@@ -5,7 +5,7 @@
 
 ### Client - Call Centre Server
 
-The client communicates with Call Centre Server through HTTP to fetch the crisis information.The client requires following interface:
+The client communicates with Call Centre Server through HTTP to fetch the crisis information. The client requires following interface:
 
 Name: Fetch list of crisis  
 Method: GET  
