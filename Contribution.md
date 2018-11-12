@@ -19,10 +19,19 @@ Wiki Update and Management|Cao Liu, Liu Fangbing
 
 ### Map Status Update Subsystem
 Map Status Update Subsystem|-
+Use Case Description|Guo Wei
+Analysis Model|Glenn
+Functional Requirements|Jeko
+Architecture Diagram|Glenn, Guo Wei
+Component Diagram|Guo Wei
+Component Implementation|Guo Wei, Glenn, Christienne
+Component Implementation|Christienne
+Component Implementation|Jeko
+Black Box Test & White Box Test|Jeko
 ----|----
 
 
-### Informatioin Dispatching Subsystem
+### Information Dispatching Subsystem
 Information Dispatching Subsystem|-
 ----|----
 Decision Table|Li Huimin, Xie Zesheng
@@ -30,11 +39,11 @@ Functional Requirements|Li Huimin, Xie Zesheng
 Non-functional Requirements|Li Huimin
 Use Case Model|Xie Zesheng
 Use Case|Xie Zesheng
-Candidate Achitecture & Reason of selection|Li Huimin, Xie Zesheng
+Candidate Architecture & Reason of selection|Li Huimin, Xie Zesheng
 Documentation of Information Dispatch Design|Li Huimin, Xie Zesheng
 SMS UI, Social Media Post UI|Xie Zesheng
 Status Report UI|Li Huimin
-Candidate Achitecture Diagram|Li Huimin, Xie Zesheng
+Candidate Architecture Diagram|Li Huimin, Xie Zesheng
 SMS Code and Documentations|Xie Zesheng
 SMS Test Cases|Xie Zesheng
 Social Media Code and Documentations|Xie Zesheng
