@@ -19,6 +19,7 @@ Wiki Update and Management|Cao Liu, Liu Fangbing
 
 ### Map Status Update Subsystem
 Map Status Update Subsystem|-
+----|----
 Use Case Description|Guo Wei
 Analysis Model|Glenn
 Functional Requirements|Jeko
@@ -28,8 +29,6 @@ Component Implementation|Guo Wei, Glenn, Christienne
 Component Implementation|Christienne
 Component Implementation|Jeko
 Black Box Test & White Box Test|Jeko
-----|----
-
 
 ### Information Dispatching Subsystem
 Information Dispatching Subsystem|-
