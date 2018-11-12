@@ -1,6 +1,36 @@
 ## Architecture Diagram
+
+* **Client and Server Architecture**
+![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/Picture1.png)
+
+* **Reasons**
+In client&server architecture, many clients request and receives services from a centralized server. Client computers provide an interface which allows a computer user to request services of the server and to display the results that the server returns. Servers wait for requests from clients and then respond to them. In our subsystem, the other two subsystems and call center frontend act as clients, call center backend act as the server, which does the critical calculation and centralization of control. The following is the reasons that we choose this architecture.
+
+1. Centralization of control
+The dedicated server control access, resources, and integrity of the data. Hence a program or unauthorized client cannot damage the system. This centralization also facilitates the task of updating data or other resources
+
+1. Scalability
+The architecture allows the developer to increase the capacity of clients and servers separately. Any element can be increased (or enhanced) at any time, or you can add new nodes to the network (clients or servers).
+
+1. Maintainability
+Client and server act as different roles and have their own responsibility. Because of the independence between client and server, when the server is replaced, repaired upgraded or even moved, the customer(client) will be minimally affected by that change.
+
 * **MVC architecture**
 ![](https://github.com/bubibubing/Lucky_Monster/blob/master/AnalysisModel/SubSystemMVC.png)
+
+* **Reasons**
+
+The MVC architecture design pattern separates the application into three components: Model (M), View (V) and Controller (C). The Model is a model or representation of the data. The model allows the system to pull data from the database and it also represents the data being transferred between the View and the Controller. The View components is used for all the UI logic of the application, including all the widgets that users interact with. The Controller controls the flow of information between the Model and the View. It acts as an interface between the Controller and View components to process all the business logic. 
+
+The MVC architecture design pattern decouples the three major components which allows efficient code reuse and parallel development. In call center subsystem, we use Django Framework and Rest API as backend and 
+
+1. Faster development process:
+
+MVC supports rapid and parallel development. If an MVC model is used to develop any particular web application then it is possible that one programmer can work on the view while the another can work on the controller to create business logic of the web application. Hence, in our subsystem, backend and frontend are developed saparately at the same time.
+
+1. Reusability
+
+Django Framework is used in backend development. Each Django app contains its own models, views and templates which are in high-cohesion. Changes inside one Django app has fewer effects on other Django apps, thus, Django apps are in loose-coupling. Django app can therefore be reused in another projects without much modification.
 
 ## Subsystem Interface Design
 ### Database Access Object
