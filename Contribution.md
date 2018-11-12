@@ -20,14 +20,14 @@ Wiki Update and Management|Cao Liu, Liu Fangbing
 ### Map Status Update Subsystem
 Map Status Update Subsystem|-
 ----|----
-Use Case Description|Guo Wei
-Analysis Model|Glenn
+Requirement Elicitation|Jeko, Christienne, Guo Wei
+Use Case Diagram & Description|Guo Wei
+Class Diagram & Dialog Map|Glenn
 Functional Requirements|Jeko
 Architecture Diagram|Glenn, Guo Wei
 Component Diagram|Guo Wei
 Component Implementation|Guo Wei, Glenn, Christienne
-Component Implementation|Christienne
-Component Implementation|Jeko
+Code Documentation|Christienne, Guo Wei
 Black Box Test & White Box Test|Jeko
 
 ### Information Dispatching Subsystem
