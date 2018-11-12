@@ -28,7 +28,7 @@ Client and server act as different roles and have their own responsibility. Beca
 
 
 ## Reasons - Map Update View
-We choose the Client-Server model as the architecture of Map Status Update subsystem. The subsystem is by its nature a web application. The server serves the web pages for the client (user’s computer) and fetch crisis-related information from the server and other information from external APIs. Our architecture model has following characteristics:
+We choose the Client-Server model as the architecture of Map Status Update subsystem. The subsystem is by its nature a web application. The server serves the web pages for the client (browser) and fetch crisis-related information from the server and other information from external APIs. Our architecture model has following characteristics:
 
 
 ### Accessibility and Centralization
