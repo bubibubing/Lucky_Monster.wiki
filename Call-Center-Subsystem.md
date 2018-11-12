@@ -20,6 +20,7 @@ Client and server act as different roles and have their own responsibility. Beca
 
 * **Reasons**
 
+
 The MVC architecture design pattern separates the application into three components: Model (M), View (V) and Controller (C). The Model is a model or representation of the data. The model allows the system to pull data from the database and it also represents the data being transferred between the View and the Controller. The View components are used for all the UI logic of the application, including all the widgets that users interact with. The Controller controls the flow of information between the Model and the View. It acts as an interface between the Controller and View components to process all the business logic. 
 
 The MVC architecture design pattern decouples the three major components which allow efficient code reuse and parallel development. Following are the reasons:
