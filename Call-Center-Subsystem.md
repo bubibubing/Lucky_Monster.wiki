@@ -22,15 +22,14 @@ Client and server act as different roles and have their own responsibility. Beca
 
 The MVC architecture design pattern separates the application into three components: Model (M), View (V) and Controller (C). The Model is a model or representation of the data. The model allows the system to pull data from the database and it also represents the data being transferred between the View and the Controller. The View components is used for all the UI logic of the application, including all the widgets that users interact with. The Controller controls the flow of information between the Model and the View. It acts as an interface between the Controller and View components to process all the business logic. 
 
-The MVC architecture design pattern decouples the three major components which allows efficient code reuse and parallel development. In call center subsystem, we use Django Framework and Rest API as backend and 
+The MVC architecture design pattern decouples the three major components which allows efficient code reuse and parallel development. Following is the reasons:
 
-1. Faster development process:
 
-MVC supports rapid and parallel development. If an MVC model is used to develop any particular web application then it is possible that one programmer can work on the view while the another can work on the controller to create business logic of the web application. Hence, in our subsystem, backend and frontend are developed saparately at the same time.
+1. Faster development process: MVC supports rapid and parallel development. If an MVC model is used to develop any particular web application ,then it is possible that one programmer can work on the view while the another can work on the controller to create business logic of the web application.
+In call center subsystem, we use Django Framework and Rest API as backend and React as frontend. Hence, in our subsystem, backend and frontend are developed saparately at the same time.
 
-1. Reusability
 
-Django Framework is used in backend development. Each Django app contains its own models, views and templates which are in high-cohesion. Changes inside one Django app has fewer effects on other Django apps, thus, Django apps are in loose-coupling. Django app can therefore be reused in another projects without much modification.
+1. Reusability:Django Framework is used in backend development. Each Django app contains its own models, views and templates which are in high-cohesion. Changes inside one Django app has fewer effects on other Django apps, thus, Django apps are in loose-coupling. Django app can therefore be reused in another projects without much modification.
 
 ## Subsystem Interface Design
 ### Database Access Object
