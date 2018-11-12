@@ -21,9 +21,9 @@ Wiki Update and Management|Cao Liu, Liu Fangbing
 Map Status Update Subsystem|-
 ----|----
 Requirement Elicitation|Jeko, Christienne, Guo Wei
+Functional & Non-functional Requirements|Jeko
 Use Case Diagram & Description|Guo Wei
 Class Diagram & Dialog Map|Glenn
-Functional Requirements|Jeko
 Architecture Diagram|Glenn, Guo Wei
 Component Diagram|Guo Wei
 Component Implementation|Guo Wei, Glenn, Christienne
