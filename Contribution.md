@@ -3,13 +3,13 @@ Call Center Subsystem|-
 ----|----
 Set Up Server|Cao Liu
 Call Center Web Page|Nakha
-Django Backend|Cao Liu
+Django Backend|Cao Liu, Liu Fangbing
 Rest API|Cao Liu, Liu Fangbing
 PostgresSQL|Cao Liu, Liu Fangbing
 Test Scripts|Cao Liu
 Use Cases|Cao Liu, Liu Fangbing
 Subsystem Functional Requirements|Cao Liu, Liu Fangbing
-Use Case Diagram|Cao Liu, Liu Fangbing
+Use Case Diagram|Liu Fangbing
 Communication Diagram|Cao Liu, Liu Fangbing
 Architecture Diagram|Cao Liu, Liu Fangbing
 Data Flow Diagram|Cao Liu, Liu Fangbing
