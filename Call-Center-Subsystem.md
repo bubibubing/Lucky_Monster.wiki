@@ -6,13 +6,14 @@
 * **Reasons**
 In client&server architecture, many clients request and receives services from a centralized server. Client computers provide an interface which allows a computer user to request services of the server and to display the results that the server returns. Servers wait for requests from clients and then respond to them. In our subsystem, the other two subsystems and call center frontend act as clients, call center backend act as the server, which does the critical calculation and centralization of control. The following is the reasons that we choose this architecture.
 
-1. Centralization of control
+* Quality Attributes
+1. Centralization of control:
 The dedicated server control access, resources, and integrity of the data. Hence a program or unauthorized client cannot damage the system. This centralization also facilitates the task of updating data or other resources
 
-1. Scalability
+1. Scalability:
 The architecture allows the developer to increase the capacity of clients and servers separately. Any element can be increased (or enhanced) at any time, or you can add new nodes to the network (clients or servers).
 
-1. Maintainability
+1. Maintainability:
 Client and server act as different roles and have their own responsibility. Because of the independence between client and server, when the server is replaced, repaired upgraded or even moved, the customer(client) will be minimally affected by that change.
 
 * **MVC architecture**
@@ -25,7 +26,7 @@ The MVC architecture design pattern separates the application into three compone
 
 The MVC architecture design pattern decouples the three major components which allow efficient code reuse and parallel development. Following are the reasons:
 
-
+* Quality Attributes:
 1. Faster development process: MVC supports rapid and parallel development. If an MVC model is used to develop any particular web application, then it is possible that one programmer can work on the view while the another can work on the controller to create business logic of the web application.
 In call center subsystem, we use Django Framework and Rest API as backend and React as frontend. Hence, in our subsystem, backend and frontend are developed separately at the same time.
 
