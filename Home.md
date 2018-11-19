@@ -32,9 +32,6 @@
 * [[ER Diagram|Analysis Model#er-diagram]]
 * [[Component Documentation (MSU)|Map Status Update (Component Documentation)]]
 
-## Lab4
-* [[|]]
-
 ## Lab5
 * [[Black Box Test|Black Box Test]]
 * [[White Box Test|White Box Test]]
