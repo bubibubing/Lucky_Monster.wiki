@@ -697,3 +697,355 @@
 
 ### Infomation Dispatching Subsystem
 
+<table border=0 cellpadding=0 cellspacing=0 width=682 style='border-collapse:
+ collapse;table-layout:fixed;width:511pt'>
+ <col width=359 style='mso-width-source:userset;mso-width-alt:11477;width:269pt'>
+ <col width=323 style='mso-width-source:userset;mso-width-alt:10325;width:242pt'>
+ <col width=287 style='mso-width-source:userset;mso-width-alt:9173;width:215pt'>
+ <col width=124 style='mso-width-source:userset;mso-width-alt:3968;width:93pt'>
+ <col width=120 style='mso-width-source:userset;mso-width-alt:3840;width:90pt'>
+ <col width=111 style='mso-width-source:userset;mso-width-alt:3541;width:83pt'>
+ <col width=87 style='width:65pt'>
+ <col width=292 style='mso-width-source:userset;mso-width-alt:9344;width:219pt'>
+ <col width=257 style='mso-width-source:userset;mso-width-alt:8234;width:193pt'>
+ <col width=241 style='mso-width-source:userset;mso-width-alt:7722;width:181pt'>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 width=359 style='height:16.0pt;width:269pt'>
+  <div dir=ltr><span style='white-space:pre-wrap'>Test Case ID:<font
+  class="font5"> SMS_Test_Case</font></span></td>
+  <td class=xl65 width=323 style='width:242pt'><span style='white-space:pre-wrap'>Test
+  Designed by:<font class="font5"> Xie Zesheng</font></span></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Test
+  Priority:<font class="font5"> High</font></span></td>
+  <td class=xl65><span style='white-space:pre-wrap'>Test Designed date:<font
+  class="font5"> 2018-10-10</font></span></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Module
+  Name:<font class="font5"> view</font></span></td>
+  <td class=xl65><span style='white-space:pre-wrap'>Test Executed by:<font
+  class="font5"> Xie Zesheng</font></span></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Test
+  Title:<font class="font5"> Test on Sending SMS</font></span></td>
+  <td class=xl65><span style='white-space:pre-wrap'>Test Execution date:<font
+  class="font5"> 2018-10-10</font></span></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Description:<font
+  class="font5"> Test the SMS services</font></span></td>
+  <td></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Pre-conditions:<font
+  class="font5"> A crisis event is been recorded</font></span></td>
+  <td></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Post-conditions:<font
+  class="font5"> NIL</font></span></td>
+  <td></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Dependencies:<font
+  class="font5"> Create Crisis Report</font></div>
+  </span></td>
+  <td></td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=359 style='width:269pt'></td>
+  <td width=323 style='width:242pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+<table border=0 cellpadding=0 cellspacing=0 width=722 style='border-collapse:
+ collapse;table-layout:fixed;width:541pt'>
+ <col width=87 style='width:65pt'>
+ <col width=133 style='mso-width-source:userset;mso-width-alt:4266;width:100pt'>
+ <col width=147 style='mso-width-source:userset;mso-width-alt:4693;width:110pt'>
+ <col width=124 style='mso-width-source:userset;mso-width-alt:3968;width:93pt'>
+ <col width=120 style='mso-width-source:userset;mso-width-alt:3840;width:90pt'>
+ <col width=111 style='mso-width-source:userset;mso-width-alt:3541;width:83pt'>
+ <tr height=23 style='height:17.0pt'>
+  <td height=23 class=xl63 width=87 style='height:17.0pt;width:65pt'>
+  <div dir=ltr><span style='white-space:pre-wrap'>No.</span></td>
+  <td class=xl63 width=133 style='width:100pt'><span style='white-space:pre-wrap'>Test
+  Case</span></td>
+  <td class=xl63 width=147 style='width:110pt'><span style='white-space:pre-wrap'>Input</span></td>
+  <td class=xl63 width=124 style='width:93pt'><span style='white-space:pre-wrap'>Expected
+  Output</span></td>
+  <td class=xl63 width=120 style='width:90pt'><span style='white-space:pre-wrap'>Actual
+  Output</span></td>
+  <td class=xl63 width=111 style='width:83pt'><span style='white-space:pre-wrap'>Status</span></td>
+ </tr>
+ <tr height=45 style='height:34.0pt'>
+  <td rowspan=4 height=180 class=xl64 width=87 style='height:136.0pt;
+  width:65pt'><span style='white-space:pre-wrap'>1</span></td>
+  <td rowspan=4 class=xl64 width=133 style='width:100pt'><span
+  style='white-space:pre-wrap'>Obtain relevant Agency</span></td>
+  <td class=xl64 width=147 style='width:110pt'><span style='white-space:pre-wrap'>Emergency
+  Ambulance,</span></td>
+  <td rowspan=4 class=xl64 width=124 style='width:93pt'><span style='white-space:
+  pre-wrap'>SCDF or Singapore Power</span></td>
+  <td rowspan=4 class=xl64 width=120 style='width:90pt'><span style='white-space:
+  pre-wrap'>SCDF or Singapore Power</span></td>
+  <td rowspan=4 class=xl64 width=111 style='width:83pt'><span style='white-space:
+  pre-wrap'>Pass</span></td>
+ </tr>
+ <tr height=45 style='height:34.0pt'>
+  <td height=45 class=xl64 width=147 style='height:34.0pt;width:110pt'><span
+  style='white-space:pre-wrap'>Rescue and Evacuation,</span></td>
+ </tr>
+ <tr height=45 style='height:34.0pt'>
+  <td height=45 class=xl64 width=147 style='height:34.0pt;width:110pt'><span
+  style='white-space:pre-wrap'>Fire-Fighting or<span
+  style='mso-spacerun:yes'> </span></span></td>
+ </tr>
+ <tr height=45 style='height:34.0pt'>
+  <td height=45 class=xl64 width=147 style='height:34.0pt;width:110pt'><span
+  style='white-space:pre-wrap'>Gas Leak Control</span></td>
+ </tr>
+ <tr height=91 style='height:68.0pt'>
+  <td height=91 class=xl64 width=87 style='height:68.0pt;width:65pt'><span
+  style='white-space:pre-wrap'>2</span></td>
+  <td class=xl64 width=133 style='width:100pt'><span style='white-space:pre-wrap'>Obtain
+  relevant Agency</span></td>
+  <td class=xl64 width=147 style='width:110pt'><span style='white-space:pre-wrap'>Helicopter</span></td>
+  <td class=xl64 width=124 style='width:93pt'><span style='white-space:pre-wrap'>No
+  relevant agency found and return error message</span></td>
+  <td class=xl64 width=120 style='width:90pt'><span style='white-space:pre-wrap'>No
+  relevant agency found and return error message</span></td>
+  <td class=xl64 width=111 style='width:83pt'><span style='white-space:pre-wrap'>Pass</span></td>
+ </tr>
+ <tr height=91 style='height:68.0pt'>
+  <td height=91 class=xl64 width=87 style='height:68.0pt;width:65pt'><span
+  style='white-space:pre-wrap'>3</span></td>
+  <td class=xl64 width=133 style='width:100pt'><span style='white-space:pre-wrap'>Retrieve
+  contact no. of relevant agency</span></td>
+  <td class=xl64 width=147 style='width:110pt'><span style='white-space:pre-wrap'>SCDF</span></td>
+  <td class=xl64 width=124 style='width:93pt'><span style='white-space:pre-wrap'>93526788</span></td>
+  <td class=xl64 width=120 style='width:90pt'><span style='white-space:pre-wrap'>93526788</span></td>
+  <td class=xl64 width=111 style='width:83pt'><span style='white-space:pre-wrap'>Pass</span></td>
+ </tr>
+ <tr height=91 style='height:68.0pt'>
+  <td height=91 class=xl64 width=87 style='height:68.0pt;width:65pt'><span
+  style='white-space:pre-wrap'>4</span></td>
+  <td class=xl64 width=133 style='width:100pt'><span style='white-space:pre-wrap'>Retrieve
+  contact no. of relevant agency</span></td>
+  <td class=xl64 width=147 style='width:110pt'><span style='white-space:pre-wrap'>Singapore
+  Power</span></td>
+  <td class=xl64 width=124 style='width:93pt'><span style='white-space:pre-wrap'>93526781</span></td>
+  <td class=xl64 width=120 style='width:90pt'><span style='white-space:pre-wrap'>93526781</span></td>
+  <td class=xl64 width=111 style='width:83pt'><span style='white-space:pre-wrap'>Pass</span></td>
+ </tr>
+ <tr height=181 style='height:136.0pt'>
+  <td height=181 class=xl64 width=87 style='height:136.0pt;width:65pt'><span
+  style='white-space:pre-wrap'>5</span></td>
+  <td class=xl64 width=133 style='width:100pt'><span style='white-space:pre-wrap'>Send
+  SMS to SCDF</span></td>
+  <td class=xl64 width=147 style='width:110pt'><span style='white-space:pre-wrap'>Venue,
+  Time, brief description of the crisis event and requested actions from SCDF</span></td>
+  <td class=xl64 width=124 style='width:93pt'><span style='white-space:pre-wrap'>A
+  SMS contains venue, time, brief description of the crisis event and requested
+  actions from SCDF that is send to SCDF</span></td>
+  <td class=xl64 width=120 style='width:90pt'><span style='white-space:pre-wrap'>A
+  SMS contains venue, time, brief description of the crisis event and requested
+  actions from SCDF that is send to SCDF</span></td>
+  <td class=xl64 width=111 style='width:83pt'><span style='white-space:pre-wrap'>Pass</span></td>
+ </tr>
+ <tr height=227 style='height:170.0pt'>
+  <td height=227 class=xl64 width=87 style='height:170.0pt;width:65pt'><span
+  style='white-space:pre-wrap'>6</span></td>
+  <td class=xl64 width=133 style='width:100pt'><span style='white-space:pre-wrap'>Send
+  SMS to Singapore Power</span></td>
+  <td class=xl64 width=147 style='width:110pt'><span style='white-space:pre-wrap'>Venue,
+  Time, brief description of the crisis event and requested actions from
+  Singapore Power</span></td>
+  <td class=xl64 width=124 style='width:93pt'><span style='white-space:pre-wrap'>A
+  SMS contains venue, time, brief description of the crisis event and requested
+  actions from Singapore Power that is send to Singapore Power</span></td>
+  <td class=xl64 width=120 style='width:90pt'><span style='white-space:pre-wrap'>A
+  SMS contains venue, time, brief description of the crisis event and requested
+  actions from Singapore Power that is send to Singapore Power</span></td>
+  <td class=xl64 width=111 style='width:83pt'><span style='white-space:pre-wrap'>Pass</span></td>
+ </tr>
+ <tr height=136 style='height:102.0pt'>
+  <td height=136 class=xl64 width=87 style='height:102.0pt;width:65pt'><span
+  style='white-space:pre-wrap'>7</span></td>
+  <td class=xl64 width=133 style='width:100pt'><span style='white-space:pre-wrap'>Display
+  successful message after the SMS sent to SCDF</span></td>
+  <td class=xl64 width=147 style='width:110pt'><span style='white-space:pre-wrap'>SMS
+  has sent to SCDF</span></td>
+  <td class=xl64 width=124 style='width:93pt'><span style='white-space:pre-wrap'>A
+  successful message display in the front-end</span></td>
+  <td class=xl64 width=120 style='width:90pt'><span style='white-space:pre-wrap'>A
+  successful message display in the front-end</span></td>
+  <td class=xl64 width=111 style='width:83pt'><span style='white-space:pre-wrap'>Pass</span></td>
+ </tr>
+ <tr height=181 style='height:136.0pt'>
+  <td height=181 class=xl64 width=87 style='height:136.0pt;width:65pt'><span
+  style='white-space:pre-wrap'>8</span></td>
+  <td class=xl64 width=133 style='width:100pt'><span style='white-space:pre-wrap'>Display
+  successful message after the SMS sent to Singapore Power</span></td>
+  <td class=xl64 width=147 style='width:110pt'><span style='white-space:pre-wrap'>SMS
+  has sent to Singapore Power</span></td>
+  <td class=xl64 width=124 style='width:93pt'><span style='white-space:pre-wrap'>A
+  successful message display in the front-end</span></td>
+  <td class=xl64 width=120 style='width:90pt'><span style='white-space:pre-wrap'>A
+  successful message display in the front-end</span></td>
+  <td class=xl64 width=111 style='width:83pt'><span style='white-space:pre-wrap'>Pass</div>
+  </span></td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=87 style='width:65pt'></td>
+  <td width=133 style='width:100pt'></td>
+  <td width=147 style='width:110pt'></td>
+  <td width=124 style='width:93pt'></td>
+  <td width=120 style='width:90pt'></td>
+  <td width=111 style='width:83pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+
+<table border=0 cellpadding=0 cellspacing=0 width=574 style='border-collapse:
+ collapse;table-layout:fixed;width:430pt'>
+ <col width=313 style='mso-width-source:userset;mso-width-alt:10026;width:235pt'>
+ <col width=87 span=3 style='width:65pt'>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 width=313 style='height:16.0pt;width:235pt'>
+  <div dir=ltr><span style='white-space:pre-wrap'>Test Case ID:<font
+  class="font5"> Email_Test_Case</font></span></td>
+  <td class=xl65 colspan=3 width=261 style='mso-ignore:colspan;width:195pt'><span
+  style='white-space:pre-wrap'>Test Designed by:<font class="font5"> Li Huimin</font></span></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Test
+  Priority:<font class="font5"> High</font></span></td>
+  <td class=xl65 colspan=3 style='mso-ignore:colspan'><span style='white-space:
+  pre-wrap'>Test Designed date:<font class="font5"> 2018-10-24</font></span></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Module
+  Name:<font class="font5"> Send_Email</font></span></td>
+  <td class=xl65 colspan=3 style='mso-ignore:colspan'><span style='white-space:
+  pre-wrap'>Test Executed by:<font class="font5"> Li Huimin</font></span></td>
+ </tr>
+ <span style='white-space:pre-wrap'></div>
+ </span>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Test
+  Title:<font class="font5"> Test on Sending Email</font></span></td>
+  <td class=xl65 colspan=3 style='mso-ignore:colspan'><span style='white-space:
+  pre-wrap'>Test Execution date:<font class="font5"> 2018-10-24</font></span></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Description:<font
+  class="font5"> Test the email sending services</font></span></td>
+  <td colspan=3 style='mso-ignore:colspan'></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 colspan=2 style='height:16.0pt;mso-ignore:colspan'><span
+  style='white-space:pre-wrap'>Pre-conditions:<font class="font5"> A crisis
+  event has been recorded.</font></span></td>
+  <td colspan=2 style='mso-ignore:colspan'></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Post-conditions:<font
+  class="font5"> NIL</font></span></td>
+  <td colspan=3 style='mso-ignore:colspan'></td>
+ </tr>
+ <tr height=21 style='height:16.0pt'>
+  <td height=21 class=xl65 style='height:16.0pt'><span style='white-space:pre-wrap'>Dependencies:<font
+  class="font5"> NIL</font></span></td>
+  <td colspan=3 style='mso-ignore:colspan'></td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=313 style='width:235pt'></td>
+  <td width=87 style='width:65pt'></td>
+  <td width=87 style='width:65pt'></td>
+  <td width=87 style='width:65pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+
+<table border=0 cellpadding=0 cellspacing=0 width=617 style='border-collapse:
+ collapse;table-layout:fixed;width:462pt'>
+ <col width=87 span=3 style='width:65pt'>
+ <col width=124 style='mso-width-source:userset;mso-width-alt:3968;width:93pt'>
+ <col width=145 style='mso-width-source:userset;mso-width-alt:4650;width:109pt'>
+ <col width=87 style='width:65pt'>
+ <tr height=45 style='height:34.0pt'>
+  <td height=45 class=xl65 width=87 style='height:34.0pt;width:65pt'></div>
+  <div dir=ltr><span style='white-space:pre-wrap'>No.</span></td>
+  <td class=xl65 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Test
+  Case</span></td>
+  <td class=xl65 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Input</span></td>
+  <td class=xl65 width=124 style='width:93pt'><span style='white-space:pre-wrap'>Expected
+  Output</span></td>
+  <td class=xl65 width=145 style='width:109pt'><span style='white-space:pre-wrap'>Actual
+  Output</span></td>
+  <td class=xl65 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Status</span></td>
+ </tr>
+ <div dir=ltr>
+ <tr height=68 style='height:51.0pt'>
+  <td rowspan=2 height=136 class=xl66 width=87 style='height:102.0pt;
+  width:65pt'><span style='white-space:pre-wrap'>1</span></td>
+  <td rowspan=2 class=xl66 width=87 style='width:65pt'><span style='white-space:
+  pre-wrap'>Send a crisis report to Prime Minister’s office through email.</span></td>
+  <td rowspan=2 class=xl66 width=87 style='width:65pt'><span style='white-space:
+  pre-wrap'>Brief description, time, location, type and status of crisis
+  records.</span></td>
+  <td class=xl66 width=124 style='width:93pt'><span style='white-space:pre-wrap'>A
+  merged report is send to Prime Minister’s office.</span></td>
+  <td class=xl66 width=145 style='width:109pt'><span style='white-space:pre-wrap'>A
+  merged report is send to Prime Minister’s office.</span></td>
+  <td rowspan=2 class=xl66 width=87 style='width:65pt'><span style='white-space:
+  pre-wrap'>Pass</span></td>
+ </tr>
+ <tr height=68 style='height:51.0pt'>
+  <td height=68 class=xl66 width=124 style='height:51.0pt;width:93pt'><span
+  style='white-space:pre-wrap'>A successful message display in the front-end.</span></td>
+  <td class=xl66 width=145 style='width:109pt'><span style='white-space:pre-wrap'>A
+  successful message display in the front-end.</span></td>
+ </tr>
+ <tr height=91 style='height:68.0pt'>
+  <td rowspan=2 height=159 class=xl66 width=87 style='height:119.0pt;
+  width:65pt'><span style='white-space:pre-wrap'>2</span></td>
+  <td rowspan=2 class=xl66 width=87 style='width:65pt'><span style='white-space:
+  pre-wrap'>Send a crisis report to Prime Minister’s office through email.</span></td>
+  <td rowspan=2 class=xl66 width=87 style='width:65pt'><span style='white-space:
+  pre-wrap'>None.</span></td>
+  <td class=xl66 width=124 style='width:93pt'><span style='white-space:pre-wrap'>A
+  “No crisis.” message is send to Prime Minister’s office.</span></td>
+  <td class=xl66 width=145 style='width:109pt'><span style='white-space:pre-wrap'>A
+  “No crisis.” message report is send to Prime Minister’s office.</span></td>
+  <td rowspan=2 class=xl66 width=87 style='width:65pt'><span style='white-space:
+  pre-wrap'>Pass</div>
+  </span></td>
+ </tr>
+ <tr height=68 style='height:51.0pt'>
+  <td height=68 class=xl66 width=124 style='height:51.0pt;width:93pt'><span
+  style='white-space:pre-wrap'>A successful message display in the front-end.</span></td>
+  <td class=xl66 width=145 style='width:109pt'><span style='white-space:pre-wrap'>A
+  successful message display in the front-end.</span></td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=87 style='width:65pt'></td>
+  <td width=87 style='width:65pt'></td>
+  <td width=87 style='width:65pt'></td>
+  <td width=124 style='width:93pt'></td>
+  <td width=145 style='width:109pt'></td>
+  <td width=87 style='width:65pt'></td>
+ </tr>
+ <![endif]>
+</table>
