@@ -1049,3 +1049,147 @@
  </tr>
  <![endif]>
 </table>
+
+
+
+<table border=0 cellpadding=0 cellspacing=0 width=572 style='border-collapse:
+ collapse;table-layout:fixed;width:429pt'>
+ <col width=313 style='mso-width-source:userset;mso-width-alt:10026;width:235pt'>
+ <col width=259 style='mso-width-source:userset;mso-width-alt:8277;width:194pt'>
+ <col width=87 span=8 style='width:65pt'>
+ <col width=124 style='mso-width-source:userset;mso-width-alt:3968;width:93pt'>
+ <col width=145 style='mso-width-source:userset;mso-width-alt:4650;width:109pt'>
+ <col width=87 span=6 style='width:65pt'>
+ <col width=79 style='mso-width-source:userset;mso-width-alt:2517;width:59pt'>
+ <tr height=23 style='height:17.0pt'>
+  <td height=23 class=xl65 width=313 style='height:17.0pt;width:235pt'>
+  <div dir=ltr><span style='white-space:pre-wrap'>
+  <meta charset=utf-8>
+  <meta charset=utf-8>
+  Test Case ID:<font class="font5"> Twitter_Test_Case</font></span></td>
+  <td class=xl65 width=259 style='width:194pt'><span style='white-space:pre-wrap'>Test
+  Designed by:<font class="font5"> Xie Zesheng</font></span></td>
+ </tr>
+ <tr height=23 style='height:17.0pt'>
+  <td height=23 class=xl65 width=313 style='height:17.0pt;width:235pt'><span
+  style='white-space:pre-wrap'>Test Priority:<font class="font5"> High</font></span></td>
+  <td class=xl65 width=259 style='width:194pt'><span style='white-space:pre-wrap'>Test
+  Designed date:<font class="font5"> 2018-10-18</font></span></td>
+ </tr>
+ <tr height=23 style='height:17.0pt'>
+  <td height=23 class=xl65 width=313 style='height:17.0pt;width:235pt'><span
+  style='white-space:pre-wrap'>Module Name:<font class="font5"> view</font></span></td>
+  <td class=xl65 width=259 style='width:194pt'><span style='white-space:pre-wrap'>Test
+  Executed by:<font class="font5"> Xie Zesheng</font></span></td>
+ </tr>
+ <tr height=23 style='height:17.0pt'>
+  <td height=23 class=xl65 width=313 style='height:17.0pt;width:235pt'><span
+  style='white-space:pre-wrap'>Test Title:<font class="font5"> Test posting on
+  Twitter</font></span></td>
+  <td class=xl65 width=259 style='width:194pt'><span style='white-space:pre-wrap'>Test
+  Execution date:<font class="font5"> 2018-10-18</font></span></td>
+ </tr>
+ <meta charset=utf-8>
+ <meta charset=utf-8>
+ <div dir=ltr>
+ <tr height=45 style='height:34.0pt'>
+  <td height=45 class=xl65 width=313 style='height:34.0pt;width:235pt'><span
+  style='white-space:pre-wrap'>Description:<font class="font5"> Test
+  publications of crisis information on Twitter</font></span></td>
+  <td class=xl66 width=259 style='width:194pt'></td>
+ </tr>
+ <tr height=45 style='height:34.0pt'>
+  <td height=45 class=xl65 width=313 style='height:34.0pt;width:235pt'><span
+  style='white-space:pre-wrap'>Pre-conditions:<font class="font5"> A crisis
+  event is been recorded</font></span></td>
+  <td class=xl66 width=259 style='width:194pt'></td>
+ </tr>
+ <tr height=23 style='height:17.0pt'>
+  <td height=23 class=xl65 width=313 style='height:17.0pt;width:235pt'><span
+  style='white-space:pre-wrap'>Post-conditions:<font class="font5"> NIL</font></span></td>
+  <td class=xl66 width=259 style='width:194pt'></td>
+ </tr>
+ <meta charset=utf-8>
+ <meta charset=utf-8>
+ <div dir=ltr>
+ <tr height=23 style='height:17.0pt'>
+  <td height=23 class=xl65 width=313 style='height:17.0pt;width:235pt'><span
+  style='white-space:pre-wrap'>Dependencies:<font class="font5"> Create Crisis
+  Report</font></span></td>
+  <td class=xl66 width=259 style='width:194pt'></td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=313 style='width:235pt'></td>
+  <td width=259 style='width:194pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+
+<table border=0 cellpadding=0 cellspacing=0 width=617 style='border-collapse:
+ collapse;table-layout:fixed;width:462pt'>
+ <col width=87 span=3 style='width:65pt'>
+ <col width=124 style='mso-width-source:userset;mso-width-alt:3968;width:93pt'>
+ <col width=145 style='mso-width-source:userset;mso-width-alt:4650;width:109pt'>
+ <col width=87 span=6 style='width:65pt'>
+ <col width=79 style='mso-width-source:userset;mso-width-alt:2517;width:59pt'>
+ <tr height=45 style='height:34.0pt'>
+  <td height=45 class=xl65 width=87 style='height:34.0pt;width:65pt'></div>
+  <div dir=ltr><span style='white-space:pre-wrap'>No.</span></td>
+  <td class=xl65 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Test
+  Case</span></td>
+  <td class=xl65 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Input</span></td>
+  <td class=xl65 width=124 style='width:93pt'><span style='white-space:pre-wrap'>Expected
+  Output</span></td>
+  <td class=xl65 width=145 style='width:109pt'><span style='white-space:pre-wrap'>Actual
+  Output</span></td>
+  <td class=xl65 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Status</span></td>
+ </tr>
+ <tr height=136 style='height:102.0pt'>
+  <td height=136 class=xl66 width=87 style='height:102.0pt;width:65pt'><span
+  style='white-space:pre-wrap'>1</span></td>
+  <td class=xl66 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Access
+  to Twitter API</span></td>
+  <td class=xl66 width=87 style='width:65pt'><span style='white-space:pre-wrap'>API
+  key, API secret key, access token and access token secret</span></td>
+  <td class=xl66 width=124 style='width:93pt'><span style='white-space:pre-wrap'>TRUE</span></td>
+  <td class=xl66 width=145 style='width:109pt'><span style='white-space:pre-wrap'>TRUE</span></td>
+  <td class=xl66 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Pass</span></td>
+ </tr>
+ <tr height=68 style='height:51.0pt'>
+  <td height=68 class=xl66 width=87 style='height:51.0pt;width:65pt'><span
+  style='white-space:pre-wrap'>2</span></td>
+  <td class=xl66 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Post
+  crisis Information on Twitter</span></td>
+  <td class=xl66 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Crisis
+  Information</span></td>
+  <td class=xl66 width=124 style='width:93pt'><span style='white-space:pre-wrap'>TRUE</span></td>
+  <td class=xl66 width=145 style='width:109pt'><span style='white-space:pre-wrap'>TRUE</span></td>
+  <td class=xl66 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Pass</span></td>
+ </tr>
+ <tr height=68 style='height:51.0pt'>
+  <td height=68 class=xl66 width=87 style='height:51.0pt;width:65pt'><span
+  style='white-space:pre-wrap'>3</span></td>
+  <td class=xl66 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Post
+  crisis Information on Twitter</span></td>
+  <td class=xl66 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Crisis
+  Information</span></td>
+  <td class=xl66 width=124 style='width:93pt'><span style='white-space:pre-wrap'>False
+  and display “Fail to post on Twitter.”</span></td>
+  <td class=xl66 width=145 style='width:109pt'><span style='white-space:pre-wrap'>False
+  and display “Fail to post on Twitter.”</span></td>
+  <td class=xl66 width=87 style='width:65pt'><span style='white-space:pre-wrap'>Pass</span></div>
+  </td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=87 style='width:65pt'></td>
+  <td width=87 style='width:65pt'></td>
+  <td width=87 style='width:65pt'></td>
+  <td width=124 style='width:93pt'></td>
+  <td width=145 style='width:109pt'></td>
+  <td width=87 style='width:65pt'></td>
+ </tr>
+ <![endif]>
+</table>
