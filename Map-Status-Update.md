@@ -26,3 +26,7 @@ https://leafletjs.com/reference-1.3.4.html
 
 The base map is provided by openStreetMap, a free map service available on the Internet. List of base map options are available at:  
 https://leaflet-extras.github.io/leaflet-providers/preview/
+
+## Software Quality Attribute Analysis  
+Availability. As the web application is served by the server, it is always available as long as there is no interruption in the server.  
+Correctness. 
